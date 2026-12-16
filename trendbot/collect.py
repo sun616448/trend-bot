@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 from trendbot.collectors import appstore, bluesky, google_trends, hackernews, producthunt, reddit, rss, tiktok, youtube
-from trendbot.collectors.base import log
+from trendbot.collectors.base import drain_notes, log
 from trendbot.models import Signal
 
 COLLECTORS = {
@@ -20,14 +20,15 @@ COLLECTORS = {
 }
 
 
-def collect_all(media_dir: Path, only: set[str] | None = None) -> tuple[list[Signal], list[str]]:
+def collect_all(media_dir: Path, only: set[str] | None = None, week: str | None = None) -> tuple[list[Signal], list[str]]:
     signals: list[Signal] = []
     notes: list[str] = []
+    drain_notes()  # start clean
     for name, fn in COLLECTORS.items():
         if only and name not in only:
             continue
         try:
-            got = fn()
+            got = fn(week=week) if name == "reddit" else fn()
             signals.extend(got)
             if not got:
                 notes.append(f"{name}: returned no signals")
@@ -43,6 +44,7 @@ def collect_all(media_dir: Path, only: set[str] | None = None) -> tuple[list[Sig
         except Exception as e:  # noqa: BLE001
             log.exception("collector tiktok failed")
             notes.append(f"tiktok: failed ({e})")
+    notes.extend(drain_notes())
     # dedupe by url across sources (keep the higher-scoring copy)
     seen: dict[str, Signal] = {}
     for s in signals:

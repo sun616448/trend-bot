@@ -11,7 +11,7 @@ from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from trendbot.models import Signal, WeekRecord
+from trendbot.models import Digest, Signal, WeekRecord
 
 ROOT = Path(__file__).resolve().parent.parent
 SECTION_META = {
@@ -82,6 +82,7 @@ def build(data: Path, out: Path) -> None:
     for i, rec in enumerate(weeks):
         signals = load_signals(data, rec.week)
         ctx = dict(rec=rec, weeks=weeks, signals=signals, is_latest=(i == 0), built=datetime.now(),
+                   is_behaviors=isinstance(rec.digest, Digest),
                    tiktok_shot=(data / "media" / rec.week / "tiktok-creative-center.png").exists())
         html = week_tpl.render(root="../", **ctx)
         (out / "weeks" / f"{rec.week}.html").write_text(html)

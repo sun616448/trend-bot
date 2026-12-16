@@ -2,7 +2,8 @@
 {% set d = rec.digest %}
 {% block title %}{{ rec.week }} · Trend Pulse{% endblock %}
 {% block nav %}
-  {% if d %}{% for sec in d.sections %}<a href="#{{ sec.key }}">{{ SECTION_META[sec.key][0] }}</a>{% endfor %}{% endif %}
+  {% if d and is_behaviors %}<a href="#behaviors">Behaviors</a>
+  {% elif d %}{% for sec in d.sections %}<a href="#{{ sec.key }}">{{ SECTION_META[sec.key][0] }}</a>{% endfor %}{% endif %}
   <a href="{{ root }}weeks/{{ rec.week }}-signals.html">All signals</a>
 {% endblock %}
 {% block content %}
@@ -24,7 +25,47 @@
   </p>
 </section>
 
-{% if d %}
+{% if d and is_behaviors %}
+<section class="section" id="behaviors" aria-labelledby="h-behaviors">
+  <div class="section-head">
+    <h2 id="h-behaviors">Emerging behaviors</h2>
+    <p class="section-sub">What people are starting to do, wear, say or buy. Every number is copied from a collected post.</p>
+  </div>
+  <div class="grid">
+  {% for b in d.behaviors %}
+    {% set img = rec.media.get('b:' ~ loop.index0) %}
+    {% set link = b.hero_url or b.sources[0].url %}
+    <article class="card{% if loop.first %} card-lead{% endif %}">
+      <a class="card-media" href="{{ link }}" target="_blank" rel="noopener" aria-label="Open {{ b.name }}">
+        {% if img %}<img src="{{ root }}media/{{ rec.week }}/{{ img }}" alt="" loading="lazy">
+        {% else %}<div class="card-placeholder" aria-hidden="true">{{ link | domain }}</div>{% endif %}
+      </a>
+      <div class="card-body">
+        <p class="behavior-meta">
+          <span class="category category-{{ b.category }}">{{ b.category }}</span>
+          {% if b.status %}<span class="status">{{ b.status }}</span>{% endif %}
+          <span class="muted">{{ b.people }} {{ 'person' if b.people == 1 else 'people' }} in cited posts</span>
+        </p>
+        <h3><a href="{{ link }}" target="_blank" rel="noopener">{{ b.name }}</a></h3>
+        <p class="summary">{{ b.what_people_do }}</p>
+        <ul class="evidence" aria-label="Evidence">
+          {% for ev in b.evidence %}<li><a href="{{ ev.source_url }}" target="_blank" rel="noopener"><b>{{ ev.value }}</b> <span>{{ ev.metric }}</span></a></li>{% endfor %}
+        </ul>
+        <p class="growth"><b>Week over week</b>
+          {% if b.growth %}{% for k, v in b.growth.items() %}{{ k }} {{ v }}{% if not loop.last %} · {% endif %}{% endfor %}
+          {% else %}<span class="muted">not tracked yet</span>{% endif %}</p>
+        {% if b.example_accounts %}<p class="accounts"><b>Who's doing it</b> {% for a in b.example_accounts %}<span>{{ a }}</span>{% endfor %}</p>{% endif %}
+        <p class="why"><b>Look ahead</b> {{ b.outlook }}</p>
+        <ul class="sources" aria-label="Sources">
+          {% for s in b.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}<span class="muted"> · {{ s.url | domain }}</span></a></li>{% endfor %}
+        </ul>
+      </div>
+    </article>
+  {% endfor %}
+  </div>
+</section>
+
+{% elif d %}
 <section class="radar" aria-labelledby="radar-h">
   <h2 id="radar-h">On the radar</h2>
   <p class="section-sub">Coming up in the next few weeks</p>
@@ -109,5 +150,6 @@
 {% endblock %}
 {% block foot %}
 <p class="muted">Generated {{ rec.generated_at.strftime('%b %d, %Y %H:%M UTC') }}{% if rec.model %} · {{ rec.model }}{% endif %}.
-{% if rec.notes %} Collector notes: {{ rec.notes | join('; ') }}.{% endif %}</p>
+{% if rec.notes %} Collector notes: {{ rec.notes | join('; ') }}.{% endif %}
+{% if rec.digest_notes %} Digest checks: {{ rec.digest_notes | join('; ') }}.{% endif %}</p>
 {% endblock %}

@@ -9,6 +9,10 @@ on:
         description: "Skip the Claude digest step (collect + build only)"
         type: boolean
         default: false
+      week:
+        description: "ISO week to (re)run, e.g. 2026-W51. Empty = current week."
+        type: string
+        default: ""
 
 permissions:
   contents: write
@@ -35,24 +39,47 @@ jobs:
           uv sync --frozen
           uv run playwright install --with-deps chromium
 
-      - name: Collect, digest, capture media, build site
+      - name: Pick week
+        run: |
+          WEEK="${{ inputs.week }}"
+          [ -n "$WEEK" ] || WEEK="$(date -u +%G-W%V)"
+          echo "WEEK=$WEEK" >> "$GITHUB_ENV"
+          echo "Running for $WEEK"
+          git config user.name "trend-bot"
+          git config user.email "trend-bot@users.noreply.github.com"
+
+      # Collected signals are committed on their own, before the Claude step, so a failed
+      # digest never loses a week of data. Re-run the digest later with the `week` input.
+      - name: Collect signals
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           TIKTOK_STORAGE_STATE: ${{ secrets.TIKTOK_STORAGE_STATE }}
+        run: uv run trendbot collect --week "$WEEK"
+
+      - name: Commit raw signals
+        run: |
+          git add data
+          git diff --cached --quiet || git commit -m "raw: $WEEK"
+          git pull --rebase origin main
+          git push
+
+      - name: Digest and media
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: |
           FLAGS=""
           if [ "${{ inputs.skip_llm }}" = "true" ] || [ -z "$ANTHROPIC_API_KEY" ]; then FLAGS="--skip-llm"; fi
-          uv run trendbot run $FLAGS
+          uv run trendbot digest --week "$WEEK" $FLAGS
 
-      - name: Commit this week's data
+      - name: Commit digest
         run: |
-          git config user.name "trend-bot"
-          git config user.email "trend-bot@users.noreply.github.com"
           git add data
-          git diff --cached --quiet || git commit -m "data: $(date -u +%G-W%V)"
+          git diff --cached --quiet || git commit -m "data: $WEEK"
           git pull --rebase origin main
           git push
+
+      - name: Build site
+        run: uv run trendbot build
 
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -32,7 +32,7 @@ def cmd_collect(week: str, only: set[str] | None) -> None:
     from trendbot.collect import collect_all, save_raw
 
     media_dir = DATA / "media" / week
-    signals, notes = collect_all(media_dir, only=only)
+    signals, notes = collect_all(media_dir, only=only, week=week)
     save_raw(signals, DATA / "raw" / f"{week}.json")
     rec_path = DATA / "digests" / f"{week}.json"
     rec = WeekRecord.model_validate_json(rec_path.read_text()) if rec_path.exists() else WeekRecord(week=week, generated_at=now_utc())
@@ -62,8 +62,9 @@ def cmd_digest(week: str, skip_llm: bool, skip_media: bool) -> None:
     if not skip_llm:
         from trendbot.digest import generate
 
-        rec.digest, rec.model = generate(signals, week)
+        rec.digest, rec.model, rec.digest_notes = generate(signals, week)
         rec.generated_at = now_utc()
+        rec.media = {}  # item keys changed with the new digest; recapture
     if rec.digest and not skip_media:
         from trendbot.media import capture
 

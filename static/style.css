@@ -151,6 +151,20 @@ p { margin: 0; }
 .tags span { font-size: 0.75rem; color: var(--text-tertiary); white-space: nowrap; }
 .tags span::before { content: "#"; }
 
+/* behaviors */
+.behavior-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.8125rem; }
+.category, .status { font-size: 0.75rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; border-radius: 999px; padding: 2px 9px; }
+.category { color: var(--accent-text); background: var(--accent-soft); }
+.status { color: var(--text-secondary); background: var(--bg-muted); }
+.evidence { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.evidence a { display: grid; gap: 2px; height: 100%; text-decoration: none; border: 1px solid var(--border); border-radius: var(--radius-inner); padding: 8px 10px; }
+@media (hover: hover) { .evidence a:hover { background: var(--bg-muted); border-color: var(--border-strong); } }
+.evidence b { font-size: 1.25rem; font-variant-numeric: tabular-nums; letter-spacing: -0.01em; }
+.evidence span { color: var(--text-secondary); font-size: 0.8125rem; text-wrap: pretty; }
+.growth, .accounts { font-size: 0.9375rem; color: var(--text-secondary); display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.growth b, .accounts b { color: var(--text-primary); font-weight: 600; }
+.accounts span { font-size: 0.8125rem; background: var(--bg-muted); border-radius: 999px; padding: 2px 9px; }
+
 /* tiktok */
 .tiktok-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; align-items: start; }
 .tiktok-shot { display: block; border-radius: var(--radius-card); overflow: hidden; border: 1px solid var(--border); background: var(--bg-surface); }

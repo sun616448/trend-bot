@@ -5,7 +5,11 @@ consumer product. Every Monday a GitHub Actions job collects signals from places
 people actually talk, asks Claude to write a four-section digest, grabs pictures, and
 publishes a static dashboard to GitHub Pages with an archive of past weeks.
 
-Sections: **Consumer products** (anything people buy, wear, eat, download or subscribe to, physical or digital, recent but not necessarily launched this week), **Digital** (platforms, AI and online behaviour), **Campaigns**, **Culture**, plus an events radar.
+Each week is 5–10 **emerging behaviors**: what people are starting to do, wear, say or buy, not news.
+Each behavior has a name, evidence numbers copied from collected posts (checked against the input in
+`trendbot/digest.py`), example accounts and a look ahead, and must be shown by at least two different
+people. Week-over-week growth is not tracked yet (the field is there and stays empty). Weeks up to
+2026-W50 used the older four-section format and still render as they were.
 
 ## Sources (all free)
 
@@ -48,6 +52,10 @@ workflow so the archive persists; `site/` is built fresh each run and deployed.
 1. Push to GitHub, then in the repo settings under **Pages** set the source to **GitHub Actions**.
 2. Add repository secrets: `ANTHROPIC_API_KEY`, and optionally `YOUTUBE_API_KEY`.
 3. Run the workflow once by hand from the Actions tab. After that it runs every Monday.
+
+The workflow commits collected signals before the Claude step, so a failed digest never loses a week.
+To redo a week, run the workflow by hand and set the `week` input (e.g. `2026-W51`). Collector problems
+(a rejected TikTok session, a reused Reddit export) show up as notes at the bottom of that week's page.
 
 ## Tuning
 

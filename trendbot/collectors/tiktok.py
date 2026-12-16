@@ -19,7 +19,7 @@ import re
 from pathlib import Path
 from urllib.parse import quote
 
-from trendbot.collectors.base import log
+from trendbot.collectors.base import log, note
 from trendbot.config import BROWSER_UA, TIKTOK_INDUSTRIES, TIKTOK_ROWS_PER_INDUSTRY
 from trendbot.models import Signal
 
@@ -239,7 +239,9 @@ def collect(screenshot_path: Path | None = None) -> list[Signal]:
             log.debug("tiktok: landed on %s", page.url)
             logged_in = is_logged_in(page)
             if state and not logged_in:
-                log.warning("tiktok: saved session was rejected; run `uv run trendbot tiktok-login` again")
+                note("tiktok: saved session was rejected, fell back to the logged-out top few; run `uv run trendbot tiktok-login` and update the TIKTOK_STORAGE_STATE secret")
+            elif not state:
+                note("tiktok: no saved session, fell back to the logged-out top few; run `uv run trendbot tiktok-login`")
             if debug_dir:
                 d = Path(debug_dir)
                 d.mkdir(parents=True, exist_ok=True)
@@ -257,10 +259,10 @@ def collect(screenshot_path: Path | None = None) -> list[Signal]:
                 try:
                     videos = collect_videos(page)
                 except Exception as e:  # noqa: BLE001
-                    log.warning("tiktok: video tab failed: %s", e)
+                    note(f"tiktok: video tab failed ({str(e)[:160]})")
             browser.close()
     except Exception as e:  # noqa: BLE001
-        log.warning("tiktok: %s", e)
+        note(f"tiktok: browser run failed ({type(e).__name__}: {str(e)[:160]})")
         return []
 
     # merge: one signal per hashtag, carrying its rank in each industry list it appeared in

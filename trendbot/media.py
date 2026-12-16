@@ -10,7 +10,7 @@ import httpx
 
 from trendbot.collectors.base import log
 from trendbot.config import BROWSER_UA
-from trendbot.models import Digest, Signal
+from trendbot.models import Digest, SectionDigest, Signal
 
 MAX_BYTES = 4_000_000
 # hosts that block or paywall headless browsers; a screenshot would just be a wall
@@ -71,49 +71,54 @@ def _find(dest_stem: Path) -> str | None:
     return None
 
 
-def capture(digest: Digest, signals: list[Signal], media_dir: Path, max_screens: int = 40) -> dict[str, str]:
-    """Returns {item_key: filename} where item_key = f'{section}:{index}'."""
+def _items(digest: Digest | SectionDigest):  # noqa: ANN202
+    """(media key, item) pairs: 'b:<i>' for behaviors, '<section>:<i>' for archived section digests."""
+    if isinstance(digest, Digest):
+        return [(f"b:{i}", b) for i, b in enumerate(digest.behaviors)]
+    return [(f"{sec.key}:{i}", it) for sec in digest.sections for i, it in enumerate(sec.items)]
+
+
+def capture(digest: Digest | SectionDigest, signals: list[Signal], media_dir: Path, max_screens: int = 40) -> dict[str, str]:
+    """Returns {item_key: filename}; see _items for the keys."""
     media_dir.mkdir(parents=True, exist_ok=True)
     by_url = {s.url: s for s in signals}
     result: dict[str, str] = {}
     to_shoot: list[tuple[str, str]] = []
 
-    for sec in digest.sections:
-        for i, it in enumerate(sec.items):
-            key = f"{sec.key}:{i}"
-            candidates = [it.hero_url] if it.hero_url else []
-            candidates += [r.url for r in it.sources]
-            dest = media_dir / _slug(key + (it.hero_url or ""))
-            if existing := _find(dest):
-                result[key] = existing
-                continue
-            # 1. the hero link's own thumbnail; 2. its og:image; 3. a screenshot of the hero link;
-            # 4. a thumbnail from a secondary source; 5. a screenshot of a secondary source.
-            hero = candidates[0]
-            hs = by_url.get(hero)
-            if hs and hs.image_url and _download(hs.image_url, dest):
+    for key, it in _items(digest):
+        candidates = [it.hero_url] if it.hero_url else []
+        candidates += [r.url for r in it.sources]
+        dest = media_dir / _slug(key + (it.hero_url or ""))
+        if existing := _find(dest):
+            result[key] = existing
+            continue
+        # 1. the hero link's own thumbnail; 2. its og:image; 3. a screenshot of the hero link;
+        # 4. a thumbnail from a secondary source; 5. a screenshot of a secondary source.
+        hero = candidates[0]
+        hs = by_url.get(hero)
+        if hs and hs.image_url and _download(hs.image_url, dest):
+            result[key] = _find(dest) or ""
+            continue
+        og = _og_image(hero)
+        if og and _download(og, dest):
+            result[key] = _find(dest) or ""
+            continue
+        if not any(h in hero for h in SKIP_SCREENSHOT):
+            to_shoot.append((key, hero))
+            continue
+        done = False
+        for u in candidates[1:]:
+            s = by_url.get(u)
+            if s and s.image_url and _download(s.image_url, dest):
                 result[key] = _find(dest) or ""
-                continue
-            og = _og_image(hero)
-            if og and _download(og, dest):
-                result[key] = _find(dest) or ""
-                continue
-            if not any(h in hero for h in SKIP_SCREENSHOT):
-                to_shoot.append((key, hero))
-                continue
-            done = False
-            for u in candidates[1:]:
-                s = by_url.get(u)
-                if s and s.image_url and _download(s.image_url, dest):
-                    result[key] = _find(dest) or ""
-                    done = True
-                    break
-            if done:
-                continue
-            for u in candidates[1:]:
-                if not any(h in u for h in SKIP_SCREENSHOT):
-                    to_shoot.append((key, u))
-                    break
+                done = True
+                break
+        if done:
+            continue
+        for u in candidates[1:]:
+            if not any(h in u for h in SKIP_SCREENSHOT):
+                to_shoot.append((key, u))
+                break
 
     if to_shoot:
         _screenshot_all(to_shoot[:max_screens], media_dir, result)

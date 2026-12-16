@@ -11,6 +11,22 @@ from trendbot.config import BROWSER_UA, USER_AGENT
 
 log = logging.getLogger("trendbot")
 
+# Degraded-but-not-empty results (a fallback, a rejected login) that should reach the digest's
+# collector notes, not just the log. collect_all() drains this after every run.
+_notes: list[str] = []
+
+
+def note(msg: str) -> None:
+    """Log a warning and record it for the week's collector notes."""
+    log.warning(msg)
+    _notes.append(msg)
+
+
+def drain_notes() -> list[str]:
+    out = list(_notes)
+    _notes.clear()
+    return out
+
 
 def client(browser_like: bool = False, headers: dict | None = None, **kw) -> httpx.Client:
     ua = BROWSER_UA if browser_like else USER_AGENT
