@@ -1,8 +1,495 @@
 {
  "week": "2026-W51",
- "generated_at": "2026-12-20T10:50:33.566093Z",
- "model": null,
- "digest": null,
+ "generated_at": "2026-12-20T10:53:36.672031Z",
+ "model": "claude-opus-5",
+ "digest": {
+  "headline": "People are calling out chatbot writing wherever they find it",
+  "tldr": [
+   "Shoppers and workers are publicly flagging reviews, ads and messages they believe a chatbot wrote, and refusing to engage with them.",
+   "Handbag owners are posting their expensive bags in car crumbs and kitchen lighting instead of staging them.",
+   "Buyers are photographing old-versus-new versions of the same product and warning each other when brands close off reviews.",
+   "Beauty shoppers are treating coupons and points as a resource to be stacked, timed and protected.",
+   "Frugal households are stretching, patching and scavenging instead of rebuying, and auditing which apps are quietly phoning home."
+  ],
+  "behaviors": [
+   {
+    "name": "Calling Out The Bot Text",
+    "what_people_do": "People are publicly flagging product reviews, ads and work messages they believe a chatbot wrote, and telling the sender to keep the output to themselves.",
+    "category": "say",
+    "evidence": [
+     {
+      "metric": "likes on the Bluesky post about sharing AI output with humans",
+      "value": "10458",
+      "source_url": "https://bsky.app/profile/caudlewag.bsky.social/post/3n5254nuauk2r"
+     },
+     {
+      "metric": "upvotes on the r/Sephora post about a ChatGPT-written product review",
+      "value": "981",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1ygzviu/which_one_of_you_knuckleheads_is_this/"
+     },
+     {
+      "metric": "likes on the Bluesky post about executives sending unedited chatbot emails",
+      "value": "1079",
+      "source_url": "https://bsky.app/profile/kattenbarge.bsky.social/post/3n4v62n2ofc2t"
+     },
+     {
+      "metric": "upvotes on the r/CommercialsIHate post about an AI-made ad",
+      "value": "317",
+      "source_url": "https://www.reddit.com/r/CommercialsIHate/comments/1yg99kh/chatgpt_mom_and_daughter_saga/"
+     }
+    ],
+    "example_accounts": [
+     "@caudlewag.bsky.social",
+     "u/NoneyaBithness",
+     "@kattenbarge.bsky.social",
+     "u/Waterman4570",
+     "u/cdrinkwine"
+    ],
+    "outlook": "Expect the callout to move from mockery into practical filtering, with shoppers discounting reviews that read as generated and teams asking colleagues to send their own words. It gets stronger if retailers start labelling or removing suspect reviews, and fades if detection becomes so unreliable that people give up guessing.",
+    "hero_url": "https://www.reddit.com/r/Sephora/comments/1ygzviu/which_one_of_you_knuckleheads_is_this/",
+    "sources": [
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/caudlewag.bsky.social/post/3n5254nuauk2r"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1ygzviu/which_one_of_you_knuckleheads_is_this/"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/kattenbarge.bsky.social/post/3n4v62n2ofc2t"
+     },
+     {
+      "label": "r/CommercialsIHate",
+      "url": "https://www.reddit.com/r/CommercialsIHate/comments/1yg99kh/chatgpt_mom_and_daughter_saga/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Bags In The Mess",
+    "what_people_do": "Handbag owners are photographing their designer bags in car backseats, kitchen lighting and crumb-covered everyday chaos instead of staging them.",
+    "category": "wear",
+    "evidence": [
+     {
+      "metric": "upvotes on the r/handbags call for unglamorous bag photos",
+      "value": "4140",
+      "source_url": "https://www.reddit.com/r/handbags/comments/1yfwzy8/show_me_the_unglamorous_everyday_lives_of_your/"
+     },
+     {
+      "metric": "comments on that r/handbags thread",
+      "value": "790",
+      "source_url": "https://www.reddit.com/r/handbags/comments/1yfwzy8/show_me_the_unglamorous_everyday_lives_of_your/"
+     },
+     {
+      "metric": "upvotes on the Gucci 'in kitchen lighting' post",
+      "value": "1170",
+      "source_url": "https://www.reddit.com/r/handbags/comments/1yhmdjy/gucci_paparazzo_in_dark_green_in_sickness_and_in/"
+     },
+     {
+      "metric": "likes on the Bluesky post calling the Trader Joe's mini tote the Birkin of our day",
+      "value": "395",
+      "source_url": "https://bsky.app/profile/pfrazee.com/post/3n4vquofclk2r"
+     }
+    ],
+    "example_accounts": [
+     "u/Usernaminggivespower",
+     "u/emiloca",
+     "u/GreatSyrup6495",
+     "@pfrazee.com"
+    ],
+    "outlook": "This pushes luxury display toward proof-of-use rather than proof-of-price, and makes cheap totes and worn-in bags readable as status. Watch whether brands start showing scuffed product themselves; a return to clean flat-lay bag content would mark the end of it.",
+    "hero_url": "https://www.reddit.com/r/handbags/comments/1yfwzy8/show_me_the_unglamorous_everyday_lives_of_your/",
+    "sources": [
+     {
+      "label": "r/handbags",
+      "url": "https://www.reddit.com/r/handbags/comments/1yfwzy8/show_me_the_unglamorous_everyday_lives_of_your/"
+     },
+     {
+      "label": "r/handbags",
+      "url": "https://www.reddit.com/r/handbags/comments/1yhmdjy/gucci_paparazzo_in_dark_green_in_sickness_and_in/"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/pfrazee.com/post/3n4vquofclk2r"
+     },
+     {
+      "label": "r/handbags",
+      "url": "https://www.reddit.com/r/handbags/comments/1ygx5lw/my_first_baguette/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Quality Downgrade Receipts",
+    "what_people_do": "Buyers are posting side-by-side photos of old and new versions of the same product and warning each other when the brand has closed off reviews.",
+    "category": "buy",
+    "evidence": [
+     {
+      "metric": "upvotes on the r/BuyItForLife hoodie quality post",
+      "value": "2592",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1ygul2b/my_fav_hoodie_from_american_giant_has_gone_down/"
+     },
+     {
+      "metric": "upvotes on the wool beanie warning post",
+      "value": "1532",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1yfgss0/just_a_warning_about_round_house_wool_beanies/"
+     },
+     {
+      "metric": "comments on the r/fastfood thread about chains getting worse",
+      "value": "1337",
+      "source_url": "https://www.reddit.com/r/fastfood/comments/1yfjtr0/so_like_whats_left_really/"
+     },
+     {
+      "metric": "upvotes on the r/Sephora post about how the store used to be",
+      "value": "511",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yh85cw/any_old_school_sephora_lovers_here/"
+     }
+    ],
+    "example_accounts": [
+     "u/Awake2dream",
+     "u/Amtrak___",
+     "u/succulent_flakepiece",
+     "u/5hrs4hrs3hrs2hrs1mor"
+    ],
+    "outlook": "These threads are becoming the de facto review layer for brands that have throttled their own review sections, and they travel into purchase decisions fast. If brands restore open reviews and fix the stitching complaints the pressure eases; if not, loyal repeat buyers start naming replacement brands in the same posts.",
+    "hero_url": "https://www.reddit.com/r/BuyItForLife/comments/1ygul2b/my_fav_hoodie_from_american_giant_has_gone_down/",
+    "sources": [
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1ygul2b/my_fav_hoodie_from_american_giant_has_gone_down/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1yfgss0/just_a_warning_about_round_house_wool_beanies/"
+     },
+     {
+      "label": "r/fastfood",
+      "url": "https://www.reddit.com/r/fastfood/comments/1yfjtr0/so_like_whats_left_really/"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yh85cw/any_old_school_sephora_lovers_here/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Guarding The Coupon Stack",
+    "what_people_do": "Beauty shoppers are hoarding points and percentage-off codes for one planned basket and getting angry when a staff member spends a discount on a small purchase.",
+    "category": "buy",
+    "evidence": [
+     {
+      "metric": "upvotes on the r/Ulta duplicate points haul post",
+      "value": "1286",
+      "source_url": "https://www.reddit.com/r/Ulta/comments/1ygdpt7/duplicate_250_point_haul/"
+     },
+     {
+      "metric": "upvotes on the r/Sephora post about a discount applied without asking",
+      "value": "242",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yj75sp/sa_applied_my_20_off_without_asking/"
+     },
+     {
+      "metric": "upvotes on the r/Ulta post about stacking mailed and in-app codes",
+      "value": "201",
+      "source_url": "https://www.reddit.com/r/Ulta/comments/1yfd76y/i_got_this_with_my_mail_today/"
+     },
+     {
+      "metric": "upvotes on the r/Sephora 'only got one thing from the sale' post",
+      "value": "185",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yk4u90/only_got_1_one_thing_from_the_sale/"
+     }
+    ],
+    "example_accounts": [
+     "u/kayastar357",
+     "u/DLM2079",
+     "u/Icy_cream568",
+     "u/canwepartylateron",
+     "u/Turbulent-Carrot-206"
+    ],
+    "outlook": "Discount timing is becoming its own skill, with shoppers holding a cart for weeks and treating a wasted code as a real loss. If retailers keep layering one-time offers, expect more empty-cart sales where only the set deals convert; simplifying to flat pricing would defuse it.",
+    "hero_url": "https://www.reddit.com/r/Ulta/comments/1ygdpt7/duplicate_250_point_haul/",
+    "sources": [
+     {
+      "label": "r/Ulta",
+      "url": "https://www.reddit.com/r/Ulta/comments/1ygdpt7/duplicate_250_point_haul/"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yj75sp/sa_applied_my_20_off_without_asking/"
+     },
+     {
+      "label": "r/Ulta",
+      "url": "https://www.reddit.com/r/Ulta/comments/1yfd76y/i_got_this_with_my_mail_today/"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yk4u90/only_got_1_one_thing_from_the_sale/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Stretch It Don't Rebuy It",
+    "what_people_do": "People are buying small fix-it tools and making things from scraps so they can avoid replacing clothes, decorations and heating.",
+    "category": "do",
+    "evidence": [
+     {
+      "metric": "upvotes on the r/Frugal waistband stretcher post",
+      "value": "5477",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yhrh2d/waistband_stretcher_saved_my_jeans/"
+     },
+     {
+      "metric": "upvotes on the scrap wreath post",
+      "value": "449",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yjj7lw/made_myself_a_wreath_for_the_door_using_scraps/"
+     },
+     {
+      "metric": "comments on the r/Frugal winter heating thread",
+      "value": "307",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yiq3jl/tips_on_keeping_your_home_warm_during_winter/"
+     },
+     {
+      "metric": "upvotes on the $100 grocery run post",
+      "value": "2679",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yh1lls/this_is_what_a_10008_grocery_run_looks_like_for/"
+     }
+    ],
+    "example_accounts": [
+     "u/CappuccinoBreve",
+     "u/Smileml",
+     "u/Pikachuu0711",
+     "u/historically_nerdy_"
+    ],
+    "outlook": "Cheap single-purpose repair gadgets and scrap-material crafts are an easy sell into January, when the bills land and nobody wants to buy new. Confirmation would be more of these tools showing up as gifts and recommendations; it stalls if people decide the fix looks worse than the replacement.",
+    "hero_url": "https://www.reddit.com/r/Frugal/comments/1yhrh2d/waistband_stretcher_saved_my_jeans/",
+    "sources": [
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yhrh2d/waistband_stretcher_saved_my_jeans/"
+     },
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yjj7lw/made_myself_a_wreath_for_the_door_using_scraps/"
+     },
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yiq3jl/tips_on_keeping_your_home_warm_during_winter/"
+     },
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yh1lls/this_is_what_a_10008_grocery_run_looks_like_for/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Rewarding The Price Cut",
+    "what_people_do": "Shoppers are loudly crediting the retailers that hand savings back and framing a membership renewal as a vote for how they want to be treated.",
+    "category": "buy",
+    "evidence": [
+     {
+      "metric": "likes on the Bluesky post about tariff refunds lowering prices",
+      "value": "9602",
+      "source_url": "https://bsky.app/profile/just-jorj.bsky.social/post/3n527vgwfsc2q"
+     },
+     {
+      "metric": "likes on the post about Costco's basic marketing",
+      "value": "8651",
+      "source_url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
+     },
+     {
+      "metric": "likes on the post about treasuring a Costco membership",
+      "value": "824",
+      "source_url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n52zcwunpk2l"
+     },
+     {
+      "metric": "upvotes on the r/Costco post about a warehouse going above and beyond",
+      "value": "1342",
+      "source_url": "https://www.reddit.com/r/Costco/comments/1yfdqs5/my_local_costco_warehouse_went_above_and_beyond/"
+     }
+    ],
+    "example_accounts": [
+     "@just-jorj.bsky.social",
+     "@nameshiv.bsky.social",
+     "@carnage4life.bsky.social",
+     "u/biddddyquuuuaint"
+    ],
+    "outlook": "Price transparency is becoming a reputation asset, and shoppers will keep comparing which chains pass savings on and which quietly keep them. It holds if other retailers publish similar moves and get the same unpaid advocacy; it collapses if shelf prices do not actually move.",
+    "hero_url": "https://bsky.app/profile/just-jorj.bsky.social/post/3n527vgwfsc2q",
+    "sources": [
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/just-jorj.bsky.social/post/3n527vgwfsc2q"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n52zcwunpk2l"
+     },
+     {
+      "label": "r/Costco",
+      "url": "https://www.reddit.com/r/Costco/comments/1yfdqs5/my_local_costco_warehouse_went_above_and_beyond/"
+     }
+    ],
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Declaring List Bankruptcy",
+    "what_people_do": "People forced off a shutting-down task app are reading years of stale to-dos, binning most of them, and hunting for a replacement that does not charge monthly.",
+    "category": "do",
+    "evidence": [
+     {
+      "metric": "comments on the r/productivity thread about switching apps",
+      "value": "232",
+      "source_url": "https://www.reddit.com/r/productivity/comments/1yg6hvh/microsoft_to_do_is_shutting_down_what_are_you/"
+     },
+     {
+      "metric": "upvotes on the post about binning a list of old tasks",
+      "value": "72",
+      "source_url": "https://www.reddit.com/r/productivity/comments/1ygkbtg/microsoft_to_do_is_shutting_down_and_my_list_has/"
+     },
+     {
+      "metric": "comments on the 'one app to organise my entire life' thread",
+      "value": "210",
+      "source_url": "https://www.reddit.com/r/productivity/comments/1ygtbuj/looking_for_one_app_to_organise_my_entire_life/"
+     },
+     {
+      "metric": "upvotes on the r/androidapps version of the switching thread",
+      "value": "46",
+      "source_url": "https://www.reddit.com/r/androidapps/comments/1yg6hox/microsoft_to_do_is_shutting_down_what_are_you/"
+     }
+    ],
+    "example_accounts": [
+     "u/S-m-a-r-t-y",
+     "u/Derserkerk",
+     "u/cherry9485",
+     "u/khaytsus"
+    ],
+    "outlook": "A forced migration is turning into a clear-out, and subscription resistance is shaping which app people land on. Watch whether simple one-off-purchase tools pick up these refugees; if the main alternatives keep paywalling basics, people will settle for notes apps and paper.",
+    "hero_url": "https://www.reddit.com/r/productivity/comments/1ygkbtg/microsoft_to_do_is_shutting_down_and_my_list_has/",
+    "sources": [
+     {
+      "label": "r/productivity",
+      "url": "https://www.reddit.com/r/productivity/comments/1yg6hvh/microsoft_to_do_is_shutting_down_what_are_you/"
+     },
+     {
+      "label": "r/productivity",
+      "url": "https://www.reddit.com/r/productivity/comments/1ygkbtg/microsoft_to_do_is_shutting_down_and_my_list_has/"
+     },
+     {
+      "label": "r/productivity",
+      "url": "https://www.reddit.com/r/productivity/comments/1ygtbuj/looking_for_one_app_to_organise_my_entire_life/"
+     },
+     {
+      "label": "r/androidapps",
+      "url": "https://www.reddit.com/r/androidapps/comments/1yg6hox/microsoft_to_do_is_shutting_down_what_are_you/"
+     }
+    ],
+    "people": 3,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Auditing What Apps Phone Home",
+    "what_people_do": "Phone owners are switching on built-in privacy reports to see which apps contact ad networks in the background, and swapping out the ones that do.",
+    "category": "do",
+    "evidence": [
+     {
+      "metric": "upvotes on the iPhone App Privacy Report PSA",
+      "value": "905",
+      "source_url": "https://www.reddit.com/r/iphone/comments/1yhdamm/psa_turn_on_app_privacy_report_some_apps_are_wild/"
+     },
+     {
+      "metric": "upvotes on the r/androidapps post about developer verification",
+      "value": "305",
+      "source_url": "https://www.reddit.com/r/androidapps/comments/1yh0djt/less_than_25_days_until_googles_mandatory/"
+     },
+     {
+      "metric": "points on the Hacker News 'Own Your Phone' post",
+      "value": "2018",
+      "source_url": "https://www.ownyourphone.org/"
+     }
+    ],
+    "example_accounts": [
+     "u/MahereMarley",
+     "u/Nitsko_blue",
+     "u/khaytsus"
+    ],
+    "outlook": "Privacy dashboards are becoming a casual hobby rather than a settings page nobody opens, and the findings feed app-deletion posts. It grows if people start publishing their worst offenders as lists; it fades if the reports stay too technical to act on.",
+    "hero_url": "https://www.reddit.com/r/iphone/comments/1yhdamm/psa_turn_on_app_privacy_report_some_apps_are_wild/",
+    "sources": [
+     {
+      "label": "r/iphone",
+      "url": "https://www.reddit.com/r/iphone/comments/1yhdamm/psa_turn_on_app_privacy_report_some_apps_are_wild/"
+     },
+     {
+      "label": "r/androidapps",
+      "url": "https://www.reddit.com/r/androidapps/comments/1yh0djt/less_than_25_days_until_googles_mandatory/"
+     },
+     {
+      "label": "Hacker News",
+      "url": "https://www.ownyourphone.org/"
+     }
+    ],
+    "people": 2,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Spending The Vision Benefit",
+    "what_people_do": "People are racing to use expiring vision and flexible-spending money on frames, and checking which retailers and brands are owned by the same eyewear group before they buy.",
+    "category": "buy",
+    "evidence": [
+     {
+      "metric": "comments on the r/femalefashionadvice thread asking what glasses people are wearing",
+      "value": "116",
+      "source_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ygmdix/baddies_with_bad_eyesight_what_glasses_are_we/"
+     },
+     {
+      "metric": "upvotes on the post about who owns the eyewear market",
+      "value": "92",
+      "source_url": "https://www.reddit.com/r/femalefashionadvice/comments/1yhknau/a_look_at_essilorluxottica_how_one_company/"
+     }
+    ],
+    "example_accounts": [
+     "u/stolen-kisses",
+     "u/CheckbookOrg"
+    ],
+    "outlook": "The year-end benefit deadline is turning frame shopping into a researched purchase, with ownership charts shared alongside style advice. Independent and direct-to-consumer frames benefit if those charts keep circulating; the habit disappears again once benefits reset in January.",
+    "hero_url": "https://www.reddit.com/r/femalefashionadvice/comments/1ygmdix/baddies_with_bad_eyesight_what_glasses_are_we/",
+    "sources": [
+     {
+      "label": "r/femalefashionadvice",
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1ygmdix/baddies_with_bad_eyesight_what_glasses_are_we/"
+     },
+     {
+      "label": "r/femalefashionadvice",
+      "url": "https://www.reddit.com/r/femalefashionadvice/comments/1yhknau/a_look_at_essilorluxottica_how_one_company/"
+     }
+    ],
+    "people": 2,
+    "growth": null,
+    "status": null
+   }
+  ]
+ },
  "signal_count": 1264,
  "source_counts": {
   "reddit": 493,
@@ -14,7 +501,16 @@
   "rss": 337,
   "tiktok": 3
  },
- "media": {},
+ "media": {
+  "b:0": "48ad79e7d9.jpg",
+  "b:1": "4e429ebecc.jpg",
+  "b:2": "3989ebfaf3.jpg",
+  "b:3": "22c3cbad83.jpg",
+  "b:4": "214150a6d5.jpg",
+  "b:5": "bbf84a1a95.webp",
+  "b:8": "57a57cf1a5.png",
+  "b:7": "2f4f79f916.jpg"
+ },
  "notes": [
   "youtube: returned no signals",
   "tiktok: saved session was rejected, fell back to the logged-out top few; run `uv run trendbot tiktok-login` and update the TIKTOK_STORAGE_STATE secret"
