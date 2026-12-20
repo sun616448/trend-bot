@@ -1,0 +1,23 @@
+{
+ "week": "2026-W51",
+ "generated_at": "2026-12-20T10:50:33.566093Z",
+ "model": null,
+ "digest": null,
+ "signal_count": 1264,
+ "source_counts": {
+  "reddit": 493,
+  "bluesky": 316,
+  "google_trends": 10,
+  "hackernews": 40,
+  "producthunt": 40,
+  "appstore": 25,
+  "rss": 337,
+  "tiktok": 3
+ },
+ "media": {},
+ "notes": [
+  "youtube: returned no signals",
+  "tiktok: saved session was rejected, fell back to the logged-out top few; run `uv run trendbot tiktok-login` and update the TIKTOK_STORAGE_STATE secret"
+ ],
+ "digest_notes": []
+}
