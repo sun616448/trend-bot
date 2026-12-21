@@ -22,6 +22,8 @@ SUBREDDITS: dict[str, list[str]] = {
     "consumer": ["BuyItForLife", "Frugal", "shutupandtakemymoney", "Target", "amazon", "hydrohomies"],
     "tech_apps": ["technology", "apple", "ChatGPT", "artificial", "iphone"],
     "marketing": ["marketing", "advertising", "CommercialsIHate", "socialmedia"],
+    # threadcount themes (added Dec 21, 2026): dopamine commerce, asia to west, proactive health
+    "threadcount": ["PokemonTCG", "popmart", "AsianBeauty", "matcha", "Zepbound", "ouraring", "Kalshi", "whatnot"],
 }
 
 # Cut Dec 21, 2026 (off-lane for threadcount). The Devvit export may still include them until the

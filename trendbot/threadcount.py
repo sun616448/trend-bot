@@ -41,6 +41,8 @@ def export(rec: WeekRecord, data: Path) -> None:
             "prediction": b.outlook,
             "horizon": b.horizon,
             "stage": b.stage,
+            "themes": b.themes,
+            "who_wins": b.who_wins,
             "area": b.area,
             "category": b.category,
             "fit": b.fit,

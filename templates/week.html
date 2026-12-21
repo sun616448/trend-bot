@@ -45,12 +45,14 @@
           <span class="category category-{{ b.category }}">{{ b.category }}</span>
           {% if b.stage %}<span class="status">{{ b.stage }}</span>{% endif %}
           {% if b.area %}<span class="muted">{{ b.area }}</span>{% endif %}
+          {% for t in b.themes or [] %}<span class="muted">· {{ t }}</span>{% endfor %}
           {% if b.status %}<span class="status">{{ b.status }}</span>{% endif %}
           <span class="muted">{{ b.people }} {{ 'person' if b.people == 1 else 'people' }} in cited posts</span>
         </p>
         <h3><a href="{{ link }}" target="_blank" rel="noopener">{{ b.name }}</a></h3>
         <p class="summary">{{ b.what_people_do }}</p>
         {% if b.signals %}<p class="why"><b>What it signals</b> {{ b.signals }}</p>{% endif %}
+        {% if b.who_wins %}<p class="why"><b>Who wins</b> {{ b.who_wins }}</p>{% endif %}
         <ul class="evidence" aria-label="Evidence">
           {% for ev in b.evidence %}<li><a href="{{ ev.source_url }}" target="_blank" rel="noopener"><b>{{ ev.value }}</b> <span>{{ ev.metric }}</span></a></li>{% endfor %}
         </ul>

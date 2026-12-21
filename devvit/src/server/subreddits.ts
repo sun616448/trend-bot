@@ -13,6 +13,8 @@ export const SUBREDDITS: string[] = [
   "technology", "apple", "ChatGPT", "artificial", "iphone",
   // marketing
   "marketing", "advertising", "CommercialsIHate", "socialmedia",
+  // threadcount themes: dopamine commerce, asia to west, proactive health
+  "PokemonTCG", "popmart", "AsianBeauty", "matcha", "Zepbound", "ouraring", "Kalshi", "whatnot",
 ];
 
 export const PER_SUBREDDIT = 12;

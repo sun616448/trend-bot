@@ -88,6 +88,10 @@ class SectionDigest(BaseModel):
 Category = Literal["do", "wear", "say", "buy", "use"]
 Area = Literal["shopping", "new products", "ai and tech", "style", "beauty", "food and drink", "home", "media and culture"]
 Stage = Literal["early", "building", "mainstream"]
+Theme = Literal[
+    "dopamine commerce", "squeezed middle", "ai behavior", "proactive health",
+    "irl and community", "asia to west", "creator-led", "other",
+]
 PostFormat = Literal["texts", "nowplaying", "desktop", "marker", "postcard", "collage", "quiz"]
 
 
@@ -115,6 +119,8 @@ class BehaviorDraft(BaseModel):
     category: Category = Field(description="do | wear | say | buy | use")
     area: Area = Field(description="Which part of consumer life it sits in")
     signals: str = Field(description="What it signals: the status, identity, money or trust reason people are doing it, and what it says about them. One or two sentences. No numbers.")
+    themes: list[Theme] = Field(description="One or two themes this behavior belongs to: dopamine commerce (ripping, drops, blind boxes, prediction markets, live shopping), squeezed middle (luxury vs ultra-cheap, quality and value), ai behavior (how people use or reject AI day to day), proactive health (GLP-1 eating, longevity, wellness spaces, invisible wearables), irl and community (run clubs, third spaces, niche communities), asia to west (Chinese, Korean or Japanese habits and products reaching the US), creator-led (brands and buying driven by creators), other")
+    who_wins: str = Field(description="One sentence naming the companies, brands or startups that benefit if this grows. Name only companies that appear in the signals you were given; empty string if none do.")
     stage: Stage = Field(description="early = a few communities, regular people; building = spreading across communities or platforms; mainstream = press and brands are already on it")
     evidence: list[Evidence] = Field(description="Two to five numbers copied from the signals, each with its signal URL")
     example_accounts: list[str] = Field(description="Two to five accounts copied from the 'by:' line of signals that show the behavior")
@@ -129,6 +135,8 @@ class Behavior(BehaviorDraft):
     # Optional here so weeks digested before these fields existed (W51 and earlier) still load.
     area: Area | None = None
     signals: str = ""
+    themes: list[Theme] = Field(default_factory=list)
+    who_wins: str = ""
     stage: Stage | None = None
     horizon: Literal["1 month", "3 months", "6 months"] | None = None
     threadcount: ThreadcountFit | None = None

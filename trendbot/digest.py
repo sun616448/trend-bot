@@ -62,6 +62,12 @@ average, estimate or compute. If a number is not in the input, do not use it.
 - signals: what it says about the people doing it. Name the status, identity, money or trust reason (showing proof \
 of use instead of proof of price; not trusting reviews; signalling taste without spending). One or two sentences. \
 This is the most important field: go past "people like it" to why it gives them something.
+- themes: one or two from the list. Prefer behaviors in dopamine commerce, ai behavior and asia to west: these \
+are threadcount's focus. Repeat behavior beats one-off behavior: people collecting, keeping streaks, going back \
+weekly, building rituals.
+- who_wins: the companies or startups riding it, only ones named in the signals. Empty if none are.
+- Skip what every tech newsletter already covers this week (the top AI-lab news, the biggest launch). threadcount is \
+for what most people haven't noticed yet.
 - stage: early, building or mainstream. Prefer early and building behaviors; include a mainstream one only if it is \
 clearly the week's biggest shift.
 - outlook: the prediction, two sentences. First a specific, checkable claim about where it goes within the horizon \
