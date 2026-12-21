@@ -19,13 +19,18 @@ MIN_BEHAVIORS = 5
 ATTEMPTS = 3
 PEOPLE_SOURCES = {"reddit", "bluesky", "tiktok", "youtube"}
 
-SYSTEM = """You find emerging consumer behaviors for people who work in marketing, brand and consumer product.
+SYSTEM = """You find emerging consumer behaviors for threadcount, an Instagram page that reads consumer behavior \
+early: how people shop, what they buy, wear and use, the new products they pick up, and how they use AI and tech in \
+daily life. Each post names a behavior, says what it signals about the people doing it, and predicts where it goes. \
+The page is judged on being early and right, so predictions must be specific enough to check later.
 
-A behavior is something people are starting to do, wear, say or buy:
+A behavior is something people are starting to do, wear, say, buy or use:
 - do: a new habit, routine, hack, ritual, or new way of using something
 - wear: a look, item or aesthetic people are adopting (or dropping)
 - say: slang, a phrase, a prompt or a meme format people are repeating
 - buy: a product or category people are switching to, hunting down, stocking up on or abandoning
+- use: a new way people use a product, app or AI tool in daily life (asking a chatbot to pick a gift, using a \
+fitness app as a diary), including new products people are actually adopting, not just launching
 
 A behavior is not news. These never count as a behavior, however big the story: product launches, earnings, \
 lawsuits, executive moves, acquisitions, platform feature announcements, ad campaigns, brand activations, \
@@ -39,7 +44,8 @@ You will receive this week's signals. Each has an id, a source, a URL, text and 
 behavior but cannot be its only evidence, and they do not count as people.
 
 Rules:
-- Return 5 to 10 behaviors, strongest first. Strength means how many different people show it, across how many \
+- Return 5 to 10 behaviors, strongest first. Among behaviors of similar strength, rank higher the ones that pass \
+more threadcount tests. Strength means how many different people show it, across how many \
 communities, not how loud one post is. If fewer than 5 meet the bar, return fewer. Never pad with news.
 - Every behavior must be shown by at least 2 different people: signals with different `by:` accounts among the \
 sources you cite. A TikTok hashtag signal with a post count also counts, because its posts come from many people. \
@@ -52,7 +58,19 @@ average, estimate or compute. If a number is not in the input, do not use it.
 - Numbers go only in evidence. Do not put numbers or growth claims ("up 40%", "doubling", "more than last week", \
 "exploding") in name, what_people_do, outlook, headline or tldr. There is no week-over-week data yet.
 - example_accounts: 2 to 5 accounts copied exactly from the `by:` lines of the signals that show the behavior.
-- outlook: two sentences. Where it goes next, and what would confirm or kill it.
+- area: shopping, new products, ai and tech, style, beauty, food and drink, home, or media and culture.
+- signals: what it says about the people doing it. Name the status, identity, money or trust reason (showing proof \
+of use instead of proof of price; not trusting reviews; signalling taste without spending). One or two sentences. \
+This is the most important field: go past "people like it" to why it gives them something.
+- stage: early, building or mainstream. Prefer early and building behaviors; include a mainstream one only if it is \
+clearly the week's biggest shift.
+- outlook: the prediction, two sentences. First a specific, checkable claim about where it goes within the horizon \
+(who adopts it next, which products or brands appear, what it replaces). Then what would confirm or kill it. \
+"It will keep growing" is not a prediction.
+- horizon: 1 month, 3 months or 6 months: when the prediction can be checked.
+- threadcount: whether it can become a post. Answer the four tests honestly (photographable, has_why, early, \
+personal), give a concrete photo idea, pick the best format, and write a hook: the post's opening line, lowercase \
+and casual, like a text from a friend.
 - sources: 2 to 5 signal URLs copied exactly. hero_url: the one that would make the best picture.
 - headline: one line naming the week's strongest behavior shift. tldr: 3 to 5 one-sentence bullets, each naming a behavior.
 - Ignore politics, crime and disasters.
@@ -214,7 +232,7 @@ def check(draft: DigestDraft, signals: list[Signal]) -> tuple[Digest, list[str]]
             if p not in named:
                 named.append(p)
 
-        for field in ("name", "what_people_do", "outlook"):
+        for field in ("name", "what_people_do", "signals", "outlook"):
             stray = {n for n in _nums(getattr(b, field)) if n not in all_nums and not YEAR_RE.match(n)}
             if stray:
                 notes.append(f"{b.name}: {field} has numbers not found in the input: {sorted(stray)}")
@@ -223,9 +241,12 @@ def check(draft: DigestDraft, signals: list[Signal]) -> tuple[Digest, list[str]]
             hero = b.hero_url if b.hero_url in by_url else sources[0].url
         else:  # cited only through evidence: rebuild the source list from it
             hero = evidence[0].source_url
+        tc = b.threadcount
+        fit = sum([tc.photographable, tc.has_why, tc.early, tc.personal]) if tc else 0
         out.append(
             Behavior(
                 **b.model_dump(exclude={"evidence", "example_accounts", "sources", "hero_url"}),
+                fit=fit,
                 evidence=evidence[:5],
                 example_accounts=named[:5],
                 sources=sources[:5] or [{"label": by_url[ev.source_url].source_label, "url": ev.source_url} for ev in evidence[:5]],

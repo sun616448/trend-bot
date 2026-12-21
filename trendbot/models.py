@@ -85,7 +85,22 @@ class SectionDigest(BaseModel):
 # The model writes BehaviorDraft / DigestDraft. Code checks every number, account and URL against
 # the input and fills the computed fields on Behavior (people, growth, status).
 
-Category = Literal["do", "wear", "say", "buy"]
+Category = Literal["do", "wear", "say", "buy", "use"]
+Area = Literal["shopping", "new products", "ai and tech", "style", "beauty", "food and drink", "home", "media and culture"]
+Stage = Literal["early", "building", "mainstream"]
+PostFormat = Literal["texts", "nowplaying", "desktop", "marker", "postcard", "collage", "quiz"]
+
+
+class ThreadcountFit(BaseModel):
+    """Whether a behavior can become a threadcount post (the Instagram page), and how."""
+
+    photographable: bool = Field(description="True if there is a real photo or screenshot that shows it: a thing, a look, a place, a screen. False for purely abstract habits.")
+    has_why: bool = Field(description="True if you can say in one line what it signals about the people doing it.")
+    early: bool = Field(description="True if it is still early: shown by regular people and small accounts, not yet a mainstream-press story.")
+    personal: bool = Field(description="True if a 20-something would see themselves in it.")
+    photo_idea: str = Field(description="One line: the photo to put behind the post, concrete enough to search a stock site for.")
+    format: PostFormat = Field(description="Best threadcount format: texts (iMessage bubbles), nowplaying, desktop, marker, postcard, collage (list/carousel), quiz")
+    hook: str = Field(description="The post's opening line in threadcount's voice: lowercase, casual, like a text from a friend, under 12 words. No numbers.")
 
 
 class Evidence(BaseModel):
@@ -96,16 +111,28 @@ class Evidence(BaseModel):
 
 class BehaviorDraft(BaseModel):
     name: str = Field(description="Short coined name for the behavior, 2-5 words. Names what people do, not a brand or a news story.")
-    what_people_do: str = Field(description="One sentence: what people are starting to do, wear, say or buy. No numbers.")
-    category: Category = Field(description="do | wear | say | buy")
+    what_people_do: str = Field(description="One sentence: what people are starting to do, wear, say, buy or use. No numbers.")
+    category: Category = Field(description="do | wear | say | buy | use")
+    area: Area = Field(description="Which part of consumer life it sits in")
+    signals: str = Field(description="What it signals: the status, identity, money or trust reason people are doing it, and what it says about them. One or two sentences. No numbers.")
+    stage: Stage = Field(description="early = a few communities, regular people; building = spreading across communities or platforms; mainstream = press and brands are already on it")
     evidence: list[Evidence] = Field(description="Two to five numbers copied from the signals, each with its signal URL")
     example_accounts: list[str] = Field(description="Two to five accounts copied from the 'by:' line of signals that show the behavior")
-    outlook: str = Field(description="Two sentences: where this goes next, and what would confirm or kill it. No numbers.")
+    outlook: str = Field(description="The prediction, two sentences. First: one specific, checkable claim about where this goes within the horizon (who adopts it next, what brands or products appear, what replaces it). Second: what would confirm it and what would kill it. No numbers.")
+    horizon: Literal["1 month", "3 months", "6 months"] = Field(description="When the prediction should be checkable")
     hero_url: str | None = Field(default=None, description="Best single signal URL to picture this behavior. Must be one of the signal URLs.")
     sources: list[SourceRef] = Field(description="Two to five signals that show the behavior. URLs copied exactly from the input.")
+    threadcount: ThreadcountFit
 
 
 class Behavior(BehaviorDraft):
+    # Optional here so weeks digested before these fields existed (W51 and earlier) still load.
+    area: Area | None = None
+    signals: str = ""
+    stage: Stage | None = None
+    horizon: Literal["1 month", "3 months", "6 months"] | None = None
+    threadcount: ThreadcountFit | None = None
+    fit: int = 0                                      # how many of the 4 threadcount tests pass (computed)
     people: int = 0                                   # distinct people across cited signals (computed)
     growth: dict[str, float | int | str] | None = None  # week over week, from stored history: not built yet, always None
     status: Literal["new", "growing", "steady", "fading"] | None = None  # computed from growth once it exists

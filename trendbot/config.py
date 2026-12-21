@@ -18,11 +18,15 @@ SUBREDDITS: dict[str, list[str]] = {
         "SkincareAddiction", "MakeupAddiction", "BeautyGuruChatter", "Sephora", "Ulta",
         "streetwear", "femalefashionadvice", "malefashionadvice", "Sneakers", "handbags",
     ],
-    "food_bev": ["fastfood", "snackexchange", "TraderJoes", "Costco", "starbucks", "energydrinks", "Coffee", "Sodastream"],
-    "consumer": ["BuyItForLife", "Frugal", "shutupandtakemymoney", "gadgets", "Target", "amazon", "hydrohomies"],
-    "tech_apps": ["technology", "apple", "ChatGPT", "artificial", "androidapps", "iphone", "productivity"],
-    "marketing": ["marketing", "advertising", "CommercialsIHate", "socialmedia", "Entrepreneur"],
+    "food_bev": ["fastfood", "snackexchange", "TraderJoes", "Costco", "starbucks", "Coffee"],
+    "consumer": ["BuyItForLife", "Frugal", "shutupandtakemymoney", "Target", "amazon", "hydrohomies"],
+    "tech_apps": ["technology", "apple", "ChatGPT", "artificial", "iphone"],
+    "marketing": ["marketing", "advertising", "CommercialsIHate", "socialmedia"],
 }
+
+# Cut Dec 21, 2026 (off-lane for threadcount). The Devvit export may still include them until the
+# Devvit app is re-uploaded, so the Reddit collector skips them by name.
+EXCLUDED_SUBREDDITS = {"sodastream", "energydrinks", "androidapps", "productivity", "entrepreneur", "gadgets"}
 
 # Bluesky full-text searches. Kept broad; ranking does the rest.
 BLUESKY_QUERIES = [

@@ -12,6 +12,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from trendbot.collectors.base import clean, log, note
+from trendbot.config import EXCLUDED_SUBREDDITS
 from trendbot.models import Signal
 
 REDDIT_DIR = Path(__file__).resolve().parent.parent.parent / "data" / "reddit"
@@ -49,6 +50,8 @@ def collect(week: str | None = None) -> list[Signal]:
         if not url or url in seen:   # r/all and r/popular repeat posts from the other subs
             continue
         seen.add(url)
+        if str(p.get("subreddit", "")).lower() in EXCLUDED_SUBREDDITS:
+            continue
         text = clean(p.get("body"))
         if not text and p.get("url") and "reddit.com" not in p["url"]:
             text = f"Links to: {p['url']}"

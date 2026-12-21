@@ -70,6 +70,9 @@ def cmd_digest(week: str, skip_llm: bool, skip_media: bool) -> None:
 
         rec.media = capture(rec.digest, signals, DATA / "media" / week)
     rec_path.write_text(rec.model_dump_json(indent=1))
+    from trendbot.threadcount import export
+
+    export(rec, DATA)
 
 
 def cmd_build() -> None:

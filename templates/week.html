@@ -43,11 +43,14 @@
       <div class="card-body">
         <p class="behavior-meta">
           <span class="category category-{{ b.category }}">{{ b.category }}</span>
+          {% if b.stage %}<span class="status">{{ b.stage }}</span>{% endif %}
+          {% if b.area %}<span class="muted">{{ b.area }}</span>{% endif %}
           {% if b.status %}<span class="status">{{ b.status }}</span>{% endif %}
           <span class="muted">{{ b.people }} {{ 'person' if b.people == 1 else 'people' }} in cited posts</span>
         </p>
         <h3><a href="{{ link }}" target="_blank" rel="noopener">{{ b.name }}</a></h3>
         <p class="summary">{{ b.what_people_do }}</p>
+        {% if b.signals %}<p class="why"><b>What it signals</b> {{ b.signals }}</p>{% endif %}
         <ul class="evidence" aria-label="Evidence">
           {% for ev in b.evidence %}<li><a href="{{ ev.source_url }}" target="_blank" rel="noopener"><b>{{ ev.value }}</b> <span>{{ ev.metric }}</span></a></li>{% endfor %}
         </ul>
@@ -55,7 +58,8 @@
           {% if b.growth %}{% for k, v in b.growth.items() %}{{ k }} {{ v }}{% if not loop.last %} · {% endif %}{% endfor %}
           {% else %}<span class="muted">not tracked yet</span>{% endif %}</p>
         {% if b.example_accounts %}<p class="accounts"><b>Who's doing it</b> {% for a in b.example_accounts %}<span>{{ a }}</span>{% endfor %}</p>{% endif %}
-        <p class="why"><b>Look ahead</b> {{ b.outlook }}</p>
+        <p class="why"><b>{{ 'Prediction' if b.horizon else 'Look ahead' }}</b> {{ b.outlook }}{% if b.horizon %} <span class="muted">(check in {{ b.horizon }})</span>{% endif %}</p>
+        {% if b.threadcount %}<p class="accounts"><b>threadcount</b> <span>{{ b.fit }}/4 tests</span><span>{{ b.threadcount.format }}</span><span>“{{ b.threadcount.hook }}”</span></p>{% endif %}
         <ul class="sources" aria-label="Sources">
           {% for s in b.sources %}<li><a href="{{ s.url }}" target="_blank" rel="noopener">{{ s.label }}<span class="muted"> · {{ s.url | domain }}</span></a></li>{% endfor %}
         </ul>
