@@ -1,0 +1,66 @@
+[
+ {
+  "week": "2026-W52",
+  "behavior": "2016 makeup comeback",
+  "prediction": "Within three months mass brands follow the indie creators and relaunch bright palettes, colored liners and glitter toppers as spring sets, and the shade names lean openly nostalgic. Confirmed if drugstore and Sephora spring launches lead with color instead of skin tints; killed if the big spring campaigns stay neutral and the color posts stay confined to hobbyist subreddits.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Agents on your logged-in life",
+  "prediction": "Within three months the posting format shifts from bragging to defending, with dating apps, banks and marketplaces publicly adding agent-detection rules and people arguing in comments about whether an agent-written opener counts as cheating. Confirmed if a major dating or shopping app announces agent restrictions and the screen-recording genre keeps spreading; killed if agents stay too slow and brittle for people to leave them running unattended.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Beat-up bag flex",
+  "prediction": "Within six months resale listings and style accounts start pricing visible wear as a feature, with \"beautifully broken in\" framing and brands pushing conditioning and repair services instead of new drops. Confirmed if a major bag brand markets repair or restoration to shoppers rather than collectors; killed if the subreddit swings back to unboxing-fresh luxury as the thing people post.",
+  "horizon": "6 months",
+  "check_by": "2027-06-21",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Cancelling over AI features",
+  "prediction": "Within three months at least one consumer app walks back or makes optional a generative AI feature after visible cancellation threats, and \"no AI\" becomes a selling line in app store descriptions and creator tool marketing. Confirmed if a subscription app publicly adds an AI-off toggle or human-made badge; killed if the cancel posts keep coming but the apps keep reporting growth and quietly ship more AI.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Locked case walkout",
+  "prediction": "Within three months at least one beauty chain pilots unlocked shelves or in-aisle scan-to-unlock in flagship stores and markets it as a shopper experience fix. Confirmed if a retailer publicly rolls back locked cases or app-based unlocking; killed if shrink pressure wins and the complaint posts simply keep repeating without any change in store layout.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Rewarding the receipts",
+  "prediction": "Within three months rival grocers and warehouse clubs start advertising explicit price rollbacks and \"we passed it back\" messaging to chase the same goodwill, and membership renewal becomes a thing people post about. Confirmed if a competing chain runs a campaign naming savings it returned to shoppers; killed if prices rise again and the same accounts turn on the club as fast as they praised it.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Shopping the drop calendar",
+  "prediction": "Within three months other grocers copy the format with dated monthly limited runs and fan accounts that post arrival lists, and resale of discontinued grocery items on marketplaces becomes a visible side habit. Confirmed if a competing chain starts publishing a monthly limited-item drop; killed if the drop posts stay a single-retailer subreddit ritual with no one copying it.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Thrift flex Christmas",
+  "prediction": "Within a month the brown-paper and newsprint wrap look spreads from frugal forums to home and aesthetic feeds as a deliberate style, and DIY caffeine and repair-part hauls show up as regular TikTok formats. Confirmed if craft and home accounts start selling the look as intentional rather than cheap; killed if post-holiday posting reverts to hauls and the frugal hacks stay seasonal.",
+  "horizon": "1 month",
+  "check_by": "2027-01-20",
+  "status": "open"
+ }
+]
