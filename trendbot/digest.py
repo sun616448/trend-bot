@@ -66,10 +66,10 @@ This is the most important field: go past "people like it" to why it gives them 
 are threadcount's focus. Repeat behavior beats one-off behavior: people collecting, keeping streaks, going back \
 weekly, building rituals.
 - who_wins: the companies or startups riding it, only ones named in the signals. Empty if none are.
-- Skip what every tech newsletter already covers this week (the top AI-lab news, the biggest launch). threadcount is \
-for what most people haven't noticed yet.
-- stage: early, building or mainstream. Prefer early and building behaviors; include a mainstream one only if it is \
-clearly the week's biggest shift.
+- Obvious, widely covered behaviors are fine to include. Mark them mainstream, and give them a sharper \
+"signals" line than the coverage does.
+- stage: early, building or mainstream. Include a mix: early and building ones are the page's edge, mainstream \
+ones are fine when they are big this week.
 - outlook: the prediction, two sentences. First a specific, checkable claim about where it goes within the horizon \
 (who adopts it next, which products or brands appear, what it replaces). Then what would confirm or kill it. \
 "It will keep growing" is not a prediction.
