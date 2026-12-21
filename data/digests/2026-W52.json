@@ -583,15 +583,15 @@
    }
   ]
  },
- "signal_count": 1463,
+ "signal_count": 1476,
  "source_counts": {
   "reddit": 420,
-  "bluesky": 296,
+  "bluesky": 295,
   "google_trends": 10,
   "hackernews": 40,
   "producthunt": 39,
   "appstore": 25,
-  "rss": 328,
+  "rss": 342,
   "tiktok": 305
  },
  "media": {
