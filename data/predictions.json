@@ -1,66 +1,74 @@
 [
  {
   "week": "2026-W52",
-  "behavior": "2016 makeup comeback",
-  "prediction": "Within three months mass brands follow the indie creators and relaunch bright palettes, colored liners and glitter toppers as spring sets, and the shade names lean openly nostalgic. Confirmed if drugstore and Sephora spring launches lead with color instead of skin tints; killed if the big spring campaigns stay neutral and the color posts stay confined to hobbyist subreddits.",
+  "behavior": "Bragging About The Membership",
+  "prediction": "Within three months rival chains publish their own price-cut math to compete on visible fairness, and January renewal and haul posts lean on the refund story as justification. It is confirmed if another retailer announces passing savings back to shoppers, and killed if the cuts turn out to cover few items and the posts stop.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Agents on your logged-in life",
-  "prediction": "Within three months the posting format shifts from bragging to defending, with dating apps, banks and marketplaces publicly adding agent-detection rules and people arguing in comments about whether an agent-written opener counts as cheating. Confirmed if a major dating or shopping app announces agent restrictions and the screen-recording genre keeps spreading; killed if agents stay too slow and brittle for people to leave them running unattended.",
+  "behavior": "Cancelling Over AI Updates",
+  "prediction": "Within three months expect 'no generative AI' to appear as a selling line on app store pages and creative tool pricing, and at least one of these apps to make its AI features opt-in after the churn. It is confirmed if a company publicly walks back a feature, and killed if the cancel threats stay talk while the same apps climb the charts.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Beat-up bag flex",
-  "prediction": "Within six months resale listings and style accounts start pricing visible wear as a feature, with \"beautifully broken in\" framing and brands pushing conditioning and repair services instead of new drops. Confirmed if a major bag brand markets repair or restoration to shoppers rather than collectors; killed if the subreddit swings back to unboxing-fresh luxury as the thing people post.",
-  "horizon": "6 months",
-  "check_by": "2027-06-21",
-  "status": "open"
- },
- {
-  "week": "2026-W52",
-  "behavior": "Cancelling over AI features",
-  "prediction": "Within three months at least one consumer app walks back or makes optional a generative AI feature after visible cancellation threats, and \"no AI\" becomes a selling line in app store descriptions and creator tool marketing. Confirmed if a subscription app publicly adds an AI-off toggle or human-made badge; killed if the cancel posts keep coming but the apps keep reporting growth and quietly ship more AI.",
+  "behavior": "Catching The Assistant Talking",
+  "prediction": "Within three months 'left the call running' clips become a recurring genre on TikTok and r/ChatGPT, and OpenAI tightens how voice calls end after a goodbye. It is confirmed if more accounts post their own versions with different assistants, and killed if voice mode hard-cuts audio so there is nothing left to catch.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Locked case walkout",
-  "prediction": "Within three months at least one beauty chain pilots unlocked shelves or in-aisle scan-to-unlock in flagship stores and markets it as a shopper experience fix. Confirmed if a retailer publicly rolls back locked cases or app-based unlocking; killed if shrink pressure wins and the complaint posts simply keep repeating without any change in store layout.",
+  "behavior": "Color Makeup Comeback",
+  "prediction": "Within three months spring launches lead with duochrome, glitter and bright palettes rather than skin tints, and colorful looks outnumber clean-girl tutorials in beauty subreddits. It is confirmed if Ulta and Sephora endcaps tilt to color, and killed if the nostalgia stays talk while people keep buying the same neutral base products.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Rewarding the receipts",
-  "prediction": "Within three months rival grocers and warehouse clubs start advertising explicit price rollbacks and \"we passed it back\" messaging to chase the same goodwill, and membership renewal becomes a thing people post about. Confirmed if a competing chain runs a campaign naming savings it returned to shoppers; killed if prices rise again and the same accounts turn on the club as fast as they praised it.",
+  "behavior": "Deinfluence My Cart",
+  "prediction": "Within three months the deinfluence ask spreads out of beauty subs into handbag, home and tech communities and shows up as a standing comment format before big product drops. It is confirmed if mods start pinning dedicated threads for it, and killed if brands co-opt it into sponsored 'honest opinion' content and people stop believing the replies.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Shopping the drop calendar",
-  "prediction": "Within three months other grocers copy the format with dated monthly limited runs and fan accounts that post arrival lists, and resale of discontinued grocery items on marketplaces becomes a visible side habit. Confirmed if a competing chain starts publishing a monthly limited-item drop; killed if the drop posts stay a single-retailer subreddit ritual with no one copying it.",
+  "behavior": "Grocery Bag Gift Wrap",
+  "prediction": "Within three months the same wrap shows up for birthdays and Valentine's gifts, with brown-bag and fabric wrapping posts continuing after the holidays and at least one retailer playing up its paper bag as the wrapping. It is confirmed if these posts keep topping r/Frugal in January and February, and killed if people quietly switch back to clearance rolls.",
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
  },
  {
   "week": "2026-W52",
-  "behavior": "Thrift flex Christmas",
-  "prediction": "Within a month the brown-paper and newsprint wrap look spreads from frugal forums to home and aesthetic feeds as a deliberate style, and DIY caffeine and repair-part hauls show up as regular TikTok formats. Confirmed if craft and home accounts start selling the look as intentional rather than cheap; killed if post-holiday posting reverts to hauls and the frugal hacks stay seasonal.",
-  "horizon": "1 month",
-  "check_by": "2027-01-20",
+  "behavior": "My Agent Did It",
+  "prediction": "Within three months dating apps add disclosure or detection prompts for agent-written openers, and agent-run profiles become a public etiquette fight rather than a brag. It is confirmed if more screenshots of overnight agent runs spread across dating and shopping communities, and killed if reply rates collapse and people go back to writing their own openers.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "No Raw Chatbot Text",
+  "prediction": "Within three months expect 'written by a human' notes on pitch emails, freelance briefs and job applications, plus a shorthand insult in group chats for pasted model text. It is confirmed if hiring posts and client briefs start asking for it explicitly, and killed if drafting tools hide the tells well enough that nobody can spot the difference.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
+  "status": "open"
+ },
+ {
+  "week": "2026-W52",
+  "behavior": "Second-Life Handbags",
+  "prediction": "Within three months bag rehab content, conditioning, restitching and redyeing, becomes its own genre in handbag communities and on TikTok, and listings for early-2000s mid-tier leather pick up on resale apps. It is confirmed if cobbler visits and repair kits start appearing in these posts, and killed if spring designer drops pull the same communities back to new buys.",
+  "horizon": "3 months",
+  "check_by": "2027-03-22",
   "status": "open"
  }
 ]

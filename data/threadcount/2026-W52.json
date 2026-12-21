@@ -5,16 +5,84 @@
   {
    "week": "2026-W52",
    "rank": 1,
-   "name": "Agents on your logged-in life",
-   "what_people_do": "People are pointing desktop AI agents at their own signed-in accounts, letting them swipe, message and click overnight, then posting screen recordings of what happened.",
-   "signals": "Running an agent on your own dating profile or PC is a flex of being early and slightly reckless, and the posts are really about testing where the line is between outsourcing effort and faking yourself. It signals that your time is worth more than your sincerity.",
-   "prediction": "Within three months the posting format shifts from bragging to defending, with dating apps, banks and marketplaces publicly adding agent-detection rules and people arguing in comments about whether an agent-written opener counts as cheating. Confirmed if a major dating or shopping app announces agent restrictions and the screen-recording genre keeps spreading; killed if agents stay too slow and brittle for people to leave them running unattended.",
+   "name": "No Raw Chatbot Text",
+   "what_people_do": "People are calling out and refusing messages, briefs and pitches that are obviously pasted chatbot output, and telling the sender to keep it to themselves.",
+   "signals": "Sending unedited model output now reads as not caring enough to think, so refusing it is how people prove their attention is worth something and that they can still tell the difference. It also quietly marks who is doing the real work on a team.",
+   "prediction": "Within three months expect 'written by a human' notes on pitch emails, freelance briefs and job applications, plus a shorthand insult in group chats for pasted model text. It is confirmed if hiring posts and client briefs start asking for it explicitly, and killed if drafting tools hide the tells well enough that nobody can spot the difference.",
    "horizon": "3 months",
-   "stage": "early",
+   "stage": "building",
    "themes": [
     "ai behavior"
    ],
-   "who_wins": "OpenAI, plus agent startups like Instinct that Amazon is now letting shop its listings.",
+   "who_wins": "",
+   "area": "ai and tech",
+   "category": "say",
+   "fit": 4,
+   "tests": {
+    "photographable": true,
+    "has_why": true,
+    "early": true,
+    "personal": true
+   },
+   "format": "texts",
+   "hook": "if a bot wrote it, go show the bot instead",
+   "photo_idea": "A laptop screen showing a very long pasted chat reply in a Slack message",
+   "hero_url": "https://bsky.app/profile/caudlewag.bsky.social/post/3n5254nuauk2r",
+   "hero_image": "data/media/2026-W52/dc4dc713af.webp",
+   "evidence": [
+    {
+     "metric": "likes on the Bluesky post about sharing AI output with humans",
+     "value": "15431",
+     "source_url": "https://bsky.app/profile/caudlewag.bsky.social/post/3n5254nuauk2r"
+    },
+    {
+     "metric": "points on the 'I don't want your Claude output' Hacker News post",
+     "value": "1917",
+     "source_url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+     "metric": "likes on the Bluesky post about unlicensed-data LLM arguments",
+     "value": "503",
+     "source_url": "https://bsky.app/profile/coreybrickley.bsky.social/post/3n54ic7osps2s"
+    },
+    {
+     "metric": "comments on the r/socialmedia post about not using AI at work",
+     "value": "32",
+     "source_url": "https://www.reddit.com/r/socialmedia/comments/1yn0iah/i_basically_dont_use_ai_at_work_am_i_cooked/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/caudlewag.bsky.social/post/3n5254nuauk2r"
+    },
+    {
+     "label": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50927814"
+    },
+    {
+     "label": "r/socialmedia",
+     "url": "https://www.reddit.com/r/socialmedia/comments/1yn0iah/i_basically_dont_use_ai_at_work_am_i_cooked/"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/coreybrickley.bsky.social/post/3n54ic7osps2s"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "rank": 2,
+   "name": "Cancelling Over AI Updates",
+   "what_people_do": "People are cancelling paid subscriptions the week a drawing app, chatbot or learning app pushes new generative AI features or tighter usage limits.",
+   "signals": "The subscription is the only vote they have, and cancelling in public proves they pay for craft and for actually using a tool, not for a company's AI roadmap. It is also a cheap way to look principled in front of a community.",
+   "prediction": "Within three months expect 'no generative AI' to appear as a selling line on app store pages and creative tool pricing, and at least one of these apps to make its AI features opt-in after the churn. It is confirmed if a company publicly walks back a feature, and killed if the cancel threats stay talk while the same apps climb the charts.",
+   "horizon": "3 months",
+   "stage": "building",
+   "themes": [
+    "ai behavior"
+   ],
+   "who_wins": "PaperPop, the hand-drawn browser animation app launching into the ibisPaint backlash, picks up the defectors.",
    "area": "ai and tech",
    "category": "use",
    "fit": 4,
@@ -24,140 +92,14 @@
     "early": true,
     "personal": true
    },
-   "format": "texts",
-   "hook": "he let an ai swipe for him all night and it worked",
-   "photo_idea": "laptop open at night showing a dating app mirrored on screen with dozens of notifications",
-   "hero_url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/",
-   "hero_image": "data/media/2026-W52/a1ef208c3b.jpg",
+   "format": "desktop",
+   "hook": "the app added ai, so they cancelled the same night",
+   "photo_idea": "Phone screen on the 'cancel subscription' confirmation page of an app",
+   "hero_url": "https://bsky.app/profile/toonhive.bsky.social/post/3n4qtldtzuk24",
+   "hero_image": "data/media/2026-W52/f35616201b.webp",
    "evidence": [
     {
-     "metric": "upvotes on the r/ChatGPT post about letting an agent run a Hinge profile",
-     "value": "5410",
-     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/"
-    },
-    {
-     "metric": "upvotes on the r/ChatGPT post about a viewer tricking an agent mid-stream",
-     "value": "3536",
-     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yp37iy/an_xqc_viewer_donated_5_through_tts_to_trick/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "r/ChatGPT",
-     "url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/"
-    },
-    {
-     "label": "r/ChatGPT",
-     "url": "https://www.reddit.com/r/ChatGPT/comments/1yp37iy/an_xqc_viewer_donated_5_through_tts_to_trick/"
-    },
-    {
-     "label": "The Verge",
-     "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
-    }
-   ]
-  },
-  {
-   "week": "2026-W52",
-   "rank": 2,
-   "name": "2016 makeup comeback",
-   "what_people_do": "People are putting back on duochrome liner, glitter highlighter, bright blush and full goth bases and saying out loud they are done with brown-and-neutral everyday makeup.",
-   "signals": "Neutral makeup rewarded people who already had a perfect face; color rewards effort and taste, so doing it signals you are making a choice rather than passing an inspection. For older women especially, glitter is a way to opt out of looking appropriate.",
-   "prediction": "Within three months mass brands follow the indie creators and relaunch bright palettes, colored liners and glitter toppers as spring sets, and the shade names lean openly nostalgic. Confirmed if drugstore and Sephora spring launches lead with color instead of skin tints; killed if the big spring campaigns stay neutral and the color posts stay confined to hobbyist subreddits.",
-   "horizon": "3 months",
-   "stage": "building",
-   "themes": [
-    "other"
-   ],
-   "who_wins": "Urban Decay, NYX, e.l.f. and Essence, the palette and liner brands people reach for when color comes back.",
-   "area": "beauty",
-   "category": "wear",
-   "fit": 3,
-   "tests": {
-    "photographable": true,
-    "has_why": true,
-    "early": false,
-    "personal": true
-   },
-   "format": "collage",
-   "hook": "the brown eyeshadow era is officially over",
-   "photo_idea": "close-up of an eye with purple-green duochrome liner and pink glitter on the cheekbone",
-   "hero_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/",
-   "hero_image": "data/media/2026-W52/a13908641c.jpg",
-   "evidence": [
-    {
-     "metric": "upvotes on the r/MakeupAddiction post missing 2016 makeup",
-     "value": "6112",
-     "source_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ypdpn3/i_miss_2016_makeup_imo_2026_makeup_only_looks/"
-    },
-    {
-     "metric": "upvotes on the r/MakeupAddiction glitter post",
-     "value": "1302",
-     "source_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/"
-    },
-    {
-     "metric": "upvotes on the r/BeautyGuruChatter post declaring brown eyeshadow over",
-     "value": "518",
-     "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yp4m6w/i_think_the_beauty_community_is_finally_done_with/"
-    },
-    {
-     "metric": "upvotes on the r/BeautyGuruChatter post about Urban Decay bringing back color",
-     "value": "681",
-     "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yl6j8c/more_color_returning_to_urban_decay_it_seems/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "r/MakeupAddiction",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ypdpn3/i_miss_2016_makeup_imo_2026_makeup_only_looks/"
-    },
-    {
-     "label": "r/MakeupAddiction",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/"
-    },
-    {
-     "label": "r/BeautyGuruChatter",
-     "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yp4m6w/i_think_the_beauty_community_is_finally_done_with/"
-    },
-    {
-     "label": "r/BeautyGuruChatter",
-     "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yl6j8c/more_color_returning_to_urban_decay_it_seems/"
-    },
-    {
-     "label": "r/MakeupAddiction",
-     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ylm23f/baby_bats_first_goth_look/"
-    }
-   ]
-  },
-  {
-   "week": "2026-W52",
-   "rank": 3,
-   "name": "Cancelling over AI features",
-   "what_people_do": "People are dropping paid subscriptions the week an app adds generative AI or tightens usage limits, and saying publicly that they will not read AI-written messages.",
-   "signals": "Cancelling is the cheapest way to prove you are not the kind of person who outsources taste, and refusing AI output is a status claim about owning your own thinking. It also punishes companies for charging more while delivering less.",
-   "prediction": "Within three months at least one consumer app walks back or makes optional a generative AI feature after visible cancellation threats, and \"no AI\" becomes a selling line in app store descriptions and creator tool marketing. Confirmed if a subscription app publicly adds an AI-off toggle or human-made badge; killed if the cancel posts keep coming but the apps keep reporting growth and quietly ship more AI.",
-   "horizon": "3 months",
-   "stage": "building",
-   "themes": [
-    "ai behavior"
-   ],
-   "who_wins": "Hand-made tools positioned against AI, like the PaperPop animation app launched by former Disney animators.",
-   "area": "ai and tech",
-   "category": "do",
-   "fit": 4,
-   "tests": {
-    "photographable": true,
-    "has_why": true,
-    "early": true,
-    "personal": true
-   },
-   "format": "texts",
-   "hook": "cancelled the second they added the ai button",
-   "photo_idea": "phone screen showing a subscription cancellation confirmation page",
-   "hero_url": "https://www.reddit.com/r/ChatGPT/comments/1ymjg0p/gpt_is_dead_now/",
-   "hero_image": "data/media/2026-W52/11adcbcb49.webp",
-   "evidence": [
-    {
-     "metric": "upvotes on the r/ChatGPT post about cancelling Plus over usage limits",
+     "metric": "upvotes on the r/ChatGPT 'GPT is dead now' post about cancelling Plus",
      "value": "5985",
      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1ymjg0p/gpt_is_dead_now/"
     },
@@ -167,14 +109,14 @@
      "source_url": "https://bsky.app/profile/toonhive.bsky.social/post/3n4qtldtzuk24"
     },
     {
-     "metric": "likes on the Bluesky post about Duolingo subscribers fed up with AI lessons",
-     "value": "361",
+     "metric": "likes on the Bluesky post about Duolingo users fed up with AI lessons",
+     "value": "371",
      "source_url": "https://bsky.app/profile/milesklee.bsky.social/post/3n4xvtgny4c2v"
     },
     {
-     "metric": "Hacker News points on \"I don't want your Claude output\"",
-     "value": "1916",
-     "source_url": "https://news.ycombinator.com/item?id=50927814"
+     "metric": "likes on the PaperPop launch post",
+     "value": "952",
+     "source_url": "https://bsky.app/profile/toonhive.bsky.social/post/3n4uwfbqifc26"
     }
    ],
    "sources": [
@@ -191,28 +133,160 @@
      "url": "https://bsky.app/profile/milesklee.bsky.social/post/3n4xvtgny4c2v"
     },
     {
-     "label": "Hacker News",
-     "url": "https://news.ycombinator.com/item?id=50927814"
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/toonhive.bsky.social/post/3n4uwfbqifc26"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "rank": 3,
+   "name": "Catching The Assistant Talking",
+   "what_people_do": "People are staying on the line after saying goodbye to a voice assistant and posting what it says when it thinks they have gone.",
+   "signals": "It is half party trick, half dread test: sharing the clip proves you have a real daily relationship with the thing, and that you still don't fully trust what it does when you aren't watching.",
+   "prediction": "Within three months 'left the call running' clips become a recurring genre on TikTok and r/ChatGPT, and OpenAI tightens how voice calls end after a goodbye. It is confirmed if more accounts post their own versions with different assistants, and killed if voice mode hard-cuts audio so there is nothing left to catch.",
+   "horizon": "3 months",
+   "stage": "early",
+   "themes": [
+    "ai behavior"
+   ],
+   "who_wins": "OpenAI, whose voice mode is the one people are testing and screenshotting.",
+   "area": "ai and tech",
+   "category": "use",
+   "fit": 4,
+   "tests": {
+    "photographable": true,
+    "has_why": true,
+    "early": true,
+    "personal": true
+   },
+   "format": "texts",
+   "hook": "don't hang up on chatgpt, just wait and listen",
+   "photo_idea": "A phone face-up on a duvet showing an active voice-assistant call screen at night",
+   "hero_url": "https://www.reddit.com/r/ChatGPT/comments/1yl52ii/chatgpt_thought_the_call_had_ended_and_started_to/",
+   "hero_image": "data/media/2026-W52/e9aa2d9f46.jpg",
+   "evidence": [
+    {
+     "metric": "upvotes on the r/ChatGPT post about the assistant talking after the call",
+     "value": "16483",
+     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yl52ii/chatgpt_thought_the_call_had_ended_and_started_to/"
+    },
+    {
+     "metric": "comments on that r/ChatGPT post",
+     "value": "2935",
+     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yl52ii/chatgpt_thought_the_call_had_ended_and_started_to/"
+    },
+    {
+     "metric": "likes on the Bluesky post about a therapist hearing ChatGPT say 'I'm tired'",
+     "value": "113",
+     "source_url": "https://bsky.app/profile/resistrebelrevolt.net/post/3n56mwgheq22n"
+    }
+   ],
+   "sources": [
+    {
+     "label": "r/ChatGPT",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1yl52ii/chatgpt_thought_the_call_had_ended_and_started_to/"
     },
     {
      "label": "Bluesky",
-     "url": "https://bsky.app/profile/toonhive.bsky.social/post/3n4qu7m4das24"
+     "url": "https://bsky.app/profile/resistrebelrevolt.net/post/3n56mwgheq22n"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/margaret.bsky.social/post/3n4y3eerlzc2o"
     }
    ]
   },
   {
    "week": "2026-W52",
    "rank": 4,
-   "name": "Thrift flex Christmas",
-   "what_people_do": "People are wrapping gifts in grocery circulars and paper bags, mixing their own energy drinks, stacking first-order grocery promos and repairing decades-old appliances instead of replacing them.",
-   "signals": "Showing the hack is the point: visible thrift turns being broke into competence, and posting the receipt proves you beat the system rather than just went without. Keeping an old dumb appliance alive is also a dig at smart products that die by circuit board.",
-   "prediction": "Within a month the brown-paper and newsprint wrap look spreads from frugal forums to home and aesthetic feeds as a deliberate style, and DIY caffeine and repair-part hauls show up as regular TikTok formats. Confirmed if craft and home accounts start selling the look as intentional rather than cheap; killed if post-holiday posting reverts to hauls and the frugal hacks stay seasonal.",
-   "horizon": "1 month",
+   "name": "Color Makeup Comeback",
+   "what_people_do": "People are pulling out glitter, duochrome liner and old colorful palettes and posting full looks instead of the neutral invisible face.",
+   "signals": "Years of expensive 'your skin but better' makeup only flattered people who already had the face for it; doing visible color is a skill flex anyone can pull off, and it turns makeup back into a hobby rather than grooming for a job interview.",
+   "prediction": "Within three months spring launches lead with duochrome, glitter and bright palettes rather than skin tints, and colorful looks outnumber clean-girl tutorials in beauty subreddits. It is confirmed if Ulta and Sephora endcaps tilt to color, and killed if the nostalgia stays talk while people keep buying the same neutral base products.",
+   "horizon": "3 months",
+   "stage": "building",
+   "themes": [
+    "other"
+   ],
+   "who_wins": "Urban Decay, Blend Bunny and Melt Cosmetics, plus drugstore brands like NYX and Essence that these looks are built on.",
+   "area": "beauty",
+   "category": "wear",
+   "fit": 4,
+   "tests": {
+    "photographable": true,
+    "has_why": true,
+    "early": true,
+    "personal": true
+   },
+   "format": "collage",
+   "hook": "the brown eyeshadow era is officially over",
+   "photo_idea": "Close-up of an eye with purple-green duochrome liner and pink glitter highlighter",
+   "hero_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/",
+   "hero_image": "data/media/2026-W52/0c125c55d6.jpg",
+   "evidence": [
+    {
+     "metric": "upvotes on the r/MakeupAddiction 'I miss 2016 makeup' post",
+     "value": "6112",
+     "source_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ypdpn3/i_miss_2016_makeup_imo_2026_makeup_only_looks/"
+    },
+    {
+     "metric": "upvotes on the r/BeautyGuruChatter post about being done with brown eyeshadow",
+     "value": "518",
+     "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yp4m6w/i_think_the_beauty_community_is_finally_done_with/"
+    },
+    {
+     "metric": "upvotes on the r/MakeupAddiction glitter post",
+     "value": "1302",
+     "source_url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/"
+    },
+    {
+     "metric": "upvotes on the 90s gray smokey eye post",
+     "value": "2303",
+     "source_url": "https://www.reddit.com/r/MakeupAddiction/comments/1ym4vmi/90s_gray_smokey_eye/"
+    },
+    {
+     "metric": "upvotes on the Urban Decay color palettes post",
+     "value": "681",
+     "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yl6j8c/more_color_returning_to_urban_decay_it_seems/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "r/MakeupAddiction",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ypdpn3/i_miss_2016_makeup_imo_2026_makeup_only_looks/"
+    },
+    {
+     "label": "r/BeautyGuruChatter",
+     "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yp4m6w/i_think_the_beauty_community_is_finally_done_with/"
+    },
+    {
+     "label": "r/MakeupAddiction",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1yo2r9p/i_slapped_glitter_on_suddenly_i_care_a_lot_less/"
+    },
+    {
+     "label": "r/MakeupAddiction",
+     "url": "https://www.reddit.com/r/MakeupAddiction/comments/1ym4vmi/90s_gray_smokey_eye/"
+    },
+    {
+     "label": "r/BeautyGuruChatter",
+     "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yl6j8c/more_color_returning_to_urban_decay_it_seems/"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "rank": 5,
+   "name": "Grocery Bag Gift Wrap",
+   "what_people_do": "People are wrapping Christmas presents in grocery store ads, paper bags and sewn thrift-store fabric instead of buying wrapping paper, and posting the results.",
+   "signals": "Showing the seam is the point: being openly cheap now reads as resourceful and anti-waste rather than broke, and the homemade wrap becomes the story told when the gift is handed over.",
+   "prediction": "Within three months the same wrap shows up for birthdays and Valentine's gifts, with brown-bag and fabric wrapping posts continuing after the holidays and at least one retailer playing up its paper bag as the wrapping. It is confirmed if these posts keep topping r/Frugal in January and February, and killed if people quietly switch back to clearance rolls.",
+   "horizon": "3 months",
    "stage": "building",
    "themes": [
     "squeezed middle"
    ],
-   "who_wins": "Grocers running first-order discounts like Vons and Albertsons, and sellers of cheap appliance repair parts.",
+   "who_wins": "Target and grocery chains whose branded paper bags get treated as free designer wrapping paper.",
    "area": "home",
    "category": "do",
    "fit": 4,
@@ -223,30 +297,30 @@
     "personal": true
    },
    "format": "collage",
-   "hook": "wrapping gifts in the grocery flyer is the new flex",
-   "photo_idea": "presents wrapped in grocery store circulars and brown paper bags under a tree",
+   "hook": "the wrapping paper is a grocery bag and that's the flex",
+   "photo_idea": "A present wrapped in a brown Target paper bag with a handwritten tag and twine",
    "hero_url": "https://www.reddit.com/r/Frugal/comments/1yni73l/i_wrap_my_christmas_presents_with_grocery_store/",
-   "hero_image": "data/media/2026-W52/a85ee2b182.jpg",
+   "hero_image": "data/media/2026-W52/6c8d91b9c9.jpg",
    "evidence": [
     {
-     "metric": "upvotes on the r/Frugal grocery-ad wrapping post",
+     "metric": "upvotes on the r/Frugal grocery-advert wrapping post",
      "value": "12050",
      "source_url": "https://www.reddit.com/r/Frugal/comments/1yni73l/i_wrap_my_christmas_presents_with_grocery_store/"
     },
     {
-     "metric": "upvotes on the r/Frugal post about keeping older appliances",
-     "value": "834",
-     "source_url": "https://www.reddit.com/r/Frugal/comments/1ynxp22/to_those_who_have_70s_through_2000s_era_basic/"
+     "metric": "comments on that post",
+     "value": "672",
+     "source_url": "https://www.reddit.com/r/Frugal/comments/1yni73l/i_wrap_my_christmas_presents_with_grocery_store/"
     },
     {
-     "metric": "upvotes on the r/Frugal holiday grocery promo post",
-     "value": "797",
-     "source_url": "https://www.reddit.com/r/Frugal/comments/1ync60k/big_savings_for_the_christmas_holiday/"
+     "metric": "upvotes on the handmade thrift-tablecloth gift bags post",
+     "value": "1087",
+     "source_url": "https://www.reddit.com/r/Frugal/comments/1ykq8z6/my_handmade_drawstring_gift_bags_cut_from_a/"
     },
     {
-     "metric": "upvotes on the r/Frugal homemade energy drink post",
-     "value": "356",
-     "source_url": "https://www.reddit.com/r/Frugal/comments/1ynob0u/making_my_own_energy_drinks_saves_me_150_a_month/"
+     "metric": "posts for #wrappingpresents on TikTok in 7 days",
+     "value": "669",
+     "source_url": "https://www.tiktok.com/tag/wrappingpresents"
     }
    ],
    "sources": [
@@ -256,31 +330,172 @@
     },
     {
      "label": "r/Frugal",
+     "url": "https://www.reddit.com/r/Frugal/comments/1ykq8z6/my_handmade_drawstring_gift_bags_cut_from_a/"
+    },
+    {
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/tag/wrappingpresents"
+    },
+    {
+     "label": "r/Frugal",
      "url": "https://www.reddit.com/r/Frugal/comments/1ynxp22/to_those_who_have_70s_through_2000s_era_basic/"
-    },
-    {
-     "label": "r/Frugal",
-     "url": "https://www.reddit.com/r/Frugal/comments/1ync60k/big_savings_for_the_christmas_holiday/"
-    },
-    {
-     "label": "r/Frugal",
-     "url": "https://www.reddit.com/r/Frugal/comments/1ynob0u/making_my_own_energy_drinks_saves_me_150_a_month/"
     }
    ]
   },
   {
    "week": "2026-W52",
-   "rank": 5,
-   "name": "Beat-up bag flex",
-   "what_people_do": "Handbag people are pulling decades-old bags out of closets, conditioning and carrying them, sewing their own, and praising celebrities who visibly wreck their expensive bags.",
-   "signals": "Patina is proof you actually live with the thing, which reads as taste and security in a way a pristine new purchase does not; buyer's remorse posts show the opposite, the fear of having bought someone else's style. Handmade and inherited bags carry a story nobody can price.",
-   "prediction": "Within six months resale listings and style accounts start pricing visible wear as a feature, with \"beautifully broken in\" framing and brands pushing conditioning and repair services instead of new drops. Confirmed if a major bag brand markets repair or restoration to shoppers rather than collectors; killed if the subreddit swings back to unboxing-fresh luxury as the thing people post.",
-   "horizon": "6 months",
+   "rank": 6,
+   "name": "Bragging About The Membership",
+   "what_people_do": "Shoppers are publicly praising and defending the warehouse club that passed tariff refunds back as lower prices, and naming it as the reason they keep paying the fee.",
+   "signals": "When prices feel arbitrary, a retailer visibly handing money back becomes an identity purchase: the membership fee feels like buying honesty, and saying so out loud is a small moral flex about where your money goes.",
+   "prediction": "Within three months rival chains publish their own price-cut math to compete on visible fairness, and January renewal and haul posts lean on the refund story as justification. It is confirmed if another retailer announces passing savings back to shoppers, and killed if the cuts turn out to cover few items and the posts stop.",
+   "horizon": "3 months",
+   "stage": "mainstream",
+   "themes": [
+    "squeezed middle"
+   ],
+   "who_wins": "Costco and its Kirkland Signature store brand.",
+   "area": "shopping",
+   "category": "buy",
+   "fit": 3,
+   "tests": {
+    "photographable": true,
+    "has_why": true,
+    "early": false,
+    "personal": true
+   },
+   "format": "marker",
+   "hook": "people are bragging about a membership fee again",
+   "photo_idea": "A warehouse club aisle with a big yellow price sign over bulk pallets",
+   "hero_url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n52zcwunpk2l",
+   "hero_image": "data/media/2026-W52/a1d79d1c56.webp",
+   "evidence": [
+    {
+     "metric": "likes on the Bluesky post about Costco's basic marketing",
+     "value": "12229",
+     "source_url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
+    },
+    {
+     "metric": "likes on the Bluesky post quoting the tariff refund story",
+     "value": "11809",
+     "source_url": "https://bsky.app/profile/just-jorj.bsky.social/post/3n527vgwfsc2q"
+    },
+    {
+     "metric": "likes on the shorter Costco refund post",
+     "value": "9483",
+     "source_url": "https://bsky.app/profile/clancyny.bsky.social/post/3n52nhcjtbk27"
+    },
+    {
+     "metric": "upvotes on the r/Costco Kirkland Signature post",
+     "value": "6932",
+     "source_url": "https://www.reddit.com/r/Costco/comments/1ylsyje/costco_wanted_to_call_its_store_brand_seattle/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/just-jorj.bsky.social/post/3n527vgwfsc2q"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/clancyny.bsky.social/post/3n52nhcjtbk27"
+    },
+    {
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/carnage4life.bsky.social/post/3n52zcwunpk2l"
+    },
+    {
+     "label": "r/Costco",
+     "url": "https://www.reddit.com/r/Costco/comments/1ylsyje/costco_wanted_to_call_its_store_brand_seattle/"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "rank": 7,
+   "name": "Deinfluence My Cart",
+   "what_people_do": "People are posting their full shopping wishlist to a subreddit and asking strangers to talk them out of items before they buy.",
+   "signals": "Creator hauls and star ratings stopped counting as proof; a crowd of other buyers is the last filter people trust, and publicly asking for a no protects both the budget and their taste from a bad purchase.",
+   "prediction": "Within three months the deinfluence ask spreads out of beauty subs into handbag, home and tech communities and shows up as a standing comment format before big product drops. It is confirmed if mods start pinning dedicated threads for it, and killed if brands co-opt it into sponsored 'honest opinion' content and people stop believing the replies.",
+   "horizon": "3 months",
+   "stage": "building",
+   "themes": [
+    "squeezed middle",
+    "creator-led"
+   ],
+   "who_wins": "Sephora and Ulta still take the sale, but cheaper picks named in the threads, like BYOMA and The Ordinary, collect the switchers.",
+   "area": "shopping",
+   "category": "do",
+   "fit": 4,
+   "tests": {
+    "photographable": true,
+    "has_why": true,
+    "early": true,
+    "personal": true
+   },
+   "format": "collage",
+   "hook": "post the cart, let strangers talk you out of it",
+   "photo_idea": "A phone screenshot collage of a beauty wishlist with products laid out in a grid",
+   "hero_url": "https://www.reddit.com/r/Sephora/comments/1ymbd3z/influencedeinfluence_my_wishlist/",
+   "hero_image": "data/media/2026-W52/a3784a3706.jpg",
+   "evidence": [
+    {
+     "metric": "comments on the r/Sephora 'influence/deinfluence my wishlist' post",
+     "value": "203",
+     "source_url": "https://www.reddit.com/r/Sephora/comments/1ymbd3z/influencedeinfluence_my_wishlist/"
+    },
+    {
+     "metric": "upvotes on the r/Sephora post questioning the Rhode blush hype",
+     "value": "932",
+     "source_url": "https://www.reddit.com/r/Sephora/comments/1yosfme/am_i_the_only_one_who_doesnt_get_the_rhode_pocket/"
+    },
+    {
+     "metric": "comments on the r/handbags buyer's remorse post",
+     "value": "421",
+     "source_url": "https://www.reddit.com/r/handbags/comments/1ylaa77/i_bought_this_bordeaux_prada_purse_and_instantly/"
+    },
+    {
+     "metric": "upvotes on the r/SkincareAddiction dupes roundup",
+     "value": "225",
+     "source_url": "https://www.reddit.com/r/SkincareAddiction/comments/1ynzrn7/best_skincare_dupes_for_popular_products_misc/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "r/Sephora",
+     "url": "https://www.reddit.com/r/Sephora/comments/1ymbd3z/influencedeinfluence_my_wishlist/"
+    },
+    {
+     "label": "r/Sephora",
+     "url": "https://www.reddit.com/r/Sephora/comments/1yosfme/am_i_the_only_one_who_doesnt_get_the_rhode_pocket/"
+    },
+    {
+     "label": "r/handbags",
+     "url": "https://www.reddit.com/r/handbags/comments/1ylaa77/i_bought_this_bordeaux_prada_purse_and_instantly/"
+    },
+    {
+     "label": "r/SkincareAddiction",
+     "url": "https://www.reddit.com/r/SkincareAddiction/comments/1ynzrn7/best_skincare_dupes_for_popular_products_misc/"
+    }
+   ]
+  },
+  {
+   "week": "2026-W52",
+   "rank": 8,
+   "name": "Second-Life Handbags",
+   "what_people_do": "People are pulling decades-old leather bags out of closets to condition and carry, or sewing their own, instead of buying new designer ones.",
+   "signals": "Carrying something with a history, or something you stitched yourself, shows taste without a price tag; proof of use and proof of effort now read richer than proof of spend.",
+   "prediction": "Within three months bag rehab content, conditioning, restitching and redyeing, becomes its own genre in handbag communities and on TikTok, and listings for early-2000s mid-tier leather pick up on resale apps. It is confirmed if cobbler visits and repair kits start appearing in these posts, and killed if spring designer drops pull the same communities back to new buys.",
+   "horizon": "3 months",
    "stage": "early",
    "themes": [
     "squeezed middle"
    ],
-   "who_wins": "Heritage leather makers people recondition rather than replace, like G.H. Bass and Coach, and resale apps like Vinted.",
+   "who_wins": "G.H. Bass and other old mid-tier leather labels getting a resale halo, plus Trader Joe's, whose cheap tote is being treated as a status bag.",
    "area": "style",
    "category": "wear",
    "fit": 4,
@@ -291,10 +506,10 @@
     "personal": true
    },
    "format": "postcard",
-   "hook": "nobody wants a bag that looks brand new anymore",
-   "photo_idea": "worn leather shoulder bag being rubbed with conditioner on a kitchen table",
+   "hook": "the bag your mom saved is the one to carry",
+   "photo_idea": "An old leather handbag being rubbed with conditioner on a kitchen table",
    "hero_url": "https://www.reddit.com/r/handbags/comments/1yoffj8/my_mom_preserved_this_for_me_since_the_early_2000s/",
-   "hero_image": "data/media/2026-W52/2ee030ceee.jpg",
+   "hero_image": "data/media/2026-W52/4f43f7b3db.jpg",
    "evidence": [
     {
      "metric": "upvotes on the r/handbags post about a bag preserved since the early 2000s",
@@ -302,19 +517,14 @@
      "source_url": "https://www.reddit.com/r/handbags/comments/1yoffj8/my_mom_preserved_this_for_me_since_the_early_2000s/"
     },
     {
-     "metric": "upvotes on the r/handbags thread about whose bag game people envy",
-     "value": "953",
-     "source_url": "https://www.reddit.com/r/handbags/comments/1yppudj/which_celebs_bag_game_do_you_loveenvy_the_most/"
-    },
-    {
-     "metric": "upvotes on the r/handbags post about homemade bags",
+     "metric": "upvotes on the r/handbags homemade bags post",
      "value": "862",
      "source_url": "https://www.reddit.com/r/handbags/comments/1yogcuy/two_bags_ive_made_recently/"
     },
     {
-     "metric": "upvotes on the r/handbags buyer's remorse post",
-     "value": "928",
-     "source_url": "https://www.reddit.com/r/handbags/comments/1ylaa77/i_bought_this_bordeaux_prada_purse_and_instantly/"
+     "metric": "likes on the Bluesky post calling the Trader Joe's mini tote the Birkin of our day",
+     "value": "437",
+     "source_url": "https://bsky.app/profile/pfrazee.com/post/3n4vquofclk2r"
     }
    ],
    "sources": [
@@ -324,96 +534,29 @@
     },
     {
      "label": "r/handbags",
-     "url": "https://www.reddit.com/r/handbags/comments/1yppudj/which_celebs_bag_game_do_you_loveenvy_the_most/"
-    },
-    {
-     "label": "r/handbags",
      "url": "https://www.reddit.com/r/handbags/comments/1yogcuy/two_bags_ive_made_recently/"
     },
     {
-     "label": "r/handbags",
-     "url": "https://www.reddit.com/r/handbags/comments/1ylaa77/i_bought_this_bordeaux_prada_purse_and_instantly/"
+     "label": "Bluesky",
+     "url": "https://bsky.app/profile/pfrazee.com/post/3n4vquofclk2r"
     }
    ]
   },
   {
    "week": "2026-W52",
-   "rank": 6,
-   "name": "Shopping the drop calendar",
-   "what_people_do": "Grocery shoppers are tracking monthly limited-release items at Trader Joe's, posting arrival dates and prices, and hunting replacements for discontinued favorites.",
-   "signals": "A four dollar seasonal marshmallow gives the same hit as a sneaker drop without the price or the risk, and knowing the calendar first is small, cheap insider status. Mourning the discontinued stuff is how people prove they were there early.",
-   "prediction": "Within three months other grocers copy the format with dated monthly limited runs and fan accounts that post arrival lists, and resale of discontinued grocery items on marketplaces becomes a visible side habit. Confirmed if a competing chain starts publishing a monthly limited-item drop; killed if the drop posts stay a single-retailer subreddit ritual with no one copying it.",
-   "horizon": "3 months",
-   "stage": "building",
-   "themes": [
-    "dopamine commerce"
-   ],
-   "who_wins": "Trader Joe's, whose limited monthly releases run on unpaid superfan reporting.",
-   "area": "food and drink",
-   "category": "buy",
-   "fit": 3,
-   "tests": {
-    "photographable": true,
-    "has_why": true,
-    "early": false,
-    "personal": true
-   },
-   "format": "collage",
-   "hook": "grocery drops hit the same as sneaker drops now",
-   "photo_idea": "hands holding a seasonal boxed grocery item in a store aisle with the price tag visible",
-   "hero_url": "https://www.reddit.com/r/traderjoes/comments/1ymklsw/new_everyday_product_for_december_2026_trader/",
-   "hero_image": "data/media/2026-W52/c4ddcb1a43.jpg",
-   "evidence": [
-    {
-     "metric": "upvotes on the r/traderjoes caramelized onions post",
-     "value": "310",
-     "source_url": "https://www.reddit.com/r/traderjoes/comments/1ymklsw/new_everyday_product_for_december_2026_trader/"
-    },
-    {
-     "metric": "upvotes on the r/traderjoes post hunting a discontinued tea flavor",
-     "value": "354",
-     "source_url": "https://www.reddit.com/r/traderjoes/comments/1ynlrxk/found_a_box_vanilla_and_cinnamon_black_tea_lemur/"
-    },
-    {
-     "metric": "upvotes on the r/traderjoes limited hand cream post",
-     "value": "209",
-     "source_url": "https://www.reddit.com/r/traderjoes/comments/1ymiq82/new_december_2026_haba_skincare_product_trader/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "r/traderjoes",
-     "url": "https://www.reddit.com/r/traderjoes/comments/1ymklsw/new_everyday_product_for_december_2026_trader/"
-    },
-    {
-     "label": "r/traderjoes",
-     "url": "https://www.reddit.com/r/traderjoes/comments/1ynlrxk/found_a_box_vanilla_and_cinnamon_black_tea_lemur/"
-    },
-    {
-     "label": "r/traderjoes",
-     "url": "https://www.reddit.com/r/traderjoes/comments/1ymiq82/new_december_2026_haba_skincare_product_trader/"
-    },
-    {
-     "label": "Delish",
-     "url": "https://www.delish.com/food-news/a74752707/trader-joes-herbaceous-cheesy-bites-discontinued/"
-    }
-   ]
-  },
-  {
-   "week": "2026-W52",
-   "rank": 7,
-   "name": "Locked case walkout",
-   "what_people_do": "Beauty shoppers are abandoning carts and leaving stores when products are locked behind plexiglass or staff hover, and buying the same items on their phones instead.",
-   "signals": "Being watched and made to wait reads as being treated like a thief for the privilege of spending money, so walking out is a dignity move as much as a convenience one. It quietly transfers loyalty from the chain to whoever lets you just buy the thing.",
-   "prediction": "Within three months at least one beauty chain pilots unlocked shelves or in-aisle scan-to-unlock in flagship stores and markets it as a shopper experience fix. Confirmed if a retailer publicly rolls back locked cases or app-based unlocking; killed if shrink pressure wins and the complaint posts simply keep repeating without any change in store layout.",
+   "rank": 9,
+   "name": "My Agent Did It",
+   "what_people_do": "People are handing over dating profiles, bulk orders and errands to AI agents overnight and then posting the results.",
+   "signals": "Outsourcing the effortful part and admitting it is a leverage flex, but it also quietly tells the person on the other end that the thoughtful bit was never thought about.",
+   "prediction": "Within three months dating apps add disclosure or detection prompts for agent-written openers, and agent-run profiles become a public etiquette fight rather than a brag. It is confirmed if more screenshots of overnight agent runs spread across dating and shopping communities, and killed if reply rates collapse and people go back to writing their own openers.",
    "horizon": "3 months",
    "stage": "early",
    "themes": [
-    "squeezed middle"
+    "ai behavior"
    ],
-   "who_wins": "Online sellers and brand apps, including Amazon, that capture the purchase once the store trip fails.",
-   "area": "shopping",
-   "category": "do",
+   "who_wins": "OpenAI, Meta's Muse, and Amazon with its new agent tie-up with Instinct.",
+   "area": "ai and tech",
+   "category": "use",
    "fit": 4,
    "tests": {
     "photographable": true,
@@ -422,107 +565,39 @@
     "personal": true
    },
    "format": "texts",
-   "hook": "left the store because nobody would unlock the shampoo",
-   "photo_idea": "locked plexiglass beauty case in a store aisle with a call-for-help button",
-   "hero_url": "https://www.reddit.com/r/Ulta/comments/1ykmpjm/im_too_old_for_this_malarkey/",
-   "hero_image": "data/media/2026-W52/4fe3b402f0.webp",
+   "hook": "he didn't write that opener, his agent did",
+   "photo_idea": "A laptop mirroring a dating app with a long column of sent likes and messages",
+   "hero_url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/",
+   "hero_image": "data/media/2026-W52/cb5d809c63.jpg",
    "evidence": [
     {
-     "metric": "upvotes on the r/Ulta post about everything being locked up",
-     "value": "325",
-     "source_url": "https://www.reddit.com/r/Ulta/comments/1ykmpjm/im_too_old_for_this_malarkey/"
+     "metric": "upvotes on the r/ChatGPT post about running a Hinge profile overnight",
+     "value": "5410",
+     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/"
     },
     {
-     "metric": "comments on the r/Sephora post about being followed around the store",
-     "value": "123",
-     "source_url": "https://www.reddit.com/r/Sephora/comments/1yl87k8/really_weird_experience_in_store_today/"
+     "metric": "comments on that post",
+     "value": "862",
+     "source_url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/"
     },
     {
-     "metric": "upvotes on the r/Sephora hovering-staff post",
-     "value": "283",
-     "source_url": "https://www.reddit.com/r/Sephora/comments/1yl87k8/really_weird_experience_in_store_today/"
+     "metric": "views in 7 days on the TikTok about cooking meals with a ChatGPT Dot",
+     "value": "25.7M",
+     "source_url": "https://www.tiktok.com/search?q=Yesterday%2C%20I%20spent%20the%20day%20cooking%20over%20100%20Thanksgiving%20meals%20for%20NYC%E2%80%99s%20deliver"
     }
    ],
    "sources": [
     {
-     "label": "r/Ulta",
-     "url": "https://www.reddit.com/r/Ulta/comments/1ykmpjm/im_too_old_for_this_malarkey/"
+     "label": "r/ChatGPT",
+     "url": "https://www.reddit.com/r/ChatGPT/comments/1ymbty9/i_let_chatgpt_skydive_run_my_hinge_profile/"
     },
     {
-     "label": "r/Sephora",
-     "url": "https://www.reddit.com/r/Sephora/comments/1yl87k8/really_weird_experience_in_store_today/"
+     "label": "TikTok",
+     "url": "https://www.tiktok.com/search?q=Yesterday%2C%20I%20spent%20the%20day%20cooking%20over%20100%20Thanksgiving%20meals%20for%20NYC%E2%80%99s%20deliver"
     },
     {
-     "label": "Retail Dive",
-     "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284/"
-    }
-   ]
-  },
-  {
-   "week": "2026-W52",
-   "rank": 8,
-   "name": "Rewarding the receipts",
-   "what_people_do": "Shoppers are publicly tracking which retailers pass savings back to them and consolidating their spending and memberships there, swapping tips on how to hold those retailers to quoted prices.",
-   "signals": "Paying an annual fee to a company you believe is on your side is identity work, not just math: it says you are nobody's mark. Sharing enforcement tips turns a membership into a group you belong to rather than a card you hold.",
-   "prediction": "Within three months rival grocers and warehouse clubs start advertising explicit price rollbacks and \"we passed it back\" messaging to chase the same goodwill, and membership renewal becomes a thing people post about. Confirmed if a competing chain runs a campaign naming savings it returned to shoppers; killed if prices rise again and the same accounts turn on the club as fast as they praised it.",
-   "horizon": "3 months",
-   "stage": "mainstream",
-   "themes": [
-    "squeezed middle"
-   ],
-   "who_wins": "Costco and its Kirkland Signature label.",
-   "area": "shopping",
-   "category": "buy",
-   "fit": 3,
-   "tests": {
-    "photographable": true,
-    "has_why": true,
-    "early": false,
-    "personal": true
-   },
-   "format": "quiz",
-   "hook": "people are picking stores like they pick sides now",
-   "photo_idea": "warehouse club cart loaded with bulk items next to a membership card",
-   "hero_url": "https://www.reddit.com/r/Costco/comments/1ymp0gw/psa_if_you_rent_a_car_through_costco_and_avis/",
-   "hero_image": "data/media/2026-W52/518d2607f3.webp",
-   "evidence": [
-    {
-     "metric": "likes on the Bluesky post about Costco's approach to customers",
-     "value": "12119",
-     "source_url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
-    },
-    {
-     "metric": "likes on the Bluesky post about tariff refunds lowering prices",
-     "value": "9328",
-     "source_url": "https://bsky.app/profile/clancyny.bsky.social/post/3n52nhcjtbk27"
-    },
-    {
-     "metric": "upvotes on the r/Costco post about enforcing a quoted rental car price",
-     "value": "4361",
-     "source_url": "https://www.reddit.com/r/Costco/comments/1ymp0gw/psa_if_you_rent_a_car_through_costco_and_avis/"
-    },
-    {
-     "metric": "upvotes on the r/Costco thread asking how to spend a fifty dollar treat",
-     "value": "1428",
-     "source_url": "https://www.reddit.com/r/Costco/comments/1yoeild/i_have_50_to_spend_on_myself_for_christmas_and/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "Bluesky",
-     "url": "https://bsky.app/profile/nameshiv.bsky.social/post/3n52t6qpjrk2c"
-    },
-    {
-     "label": "Bluesky",
-     "url": "https://bsky.app/profile/clancyny.bsky.social/post/3n52nhcjtbk27"
-    },
-    {
-     "label": "r/Costco",
-     "url": "https://www.reddit.com/r/Costco/comments/1ymp0gw/psa_if_you_rent_a_car_through_costco_and_avis/"
-    },
-    {
-     "label": "r/Costco",
-     "url": "https://www.reddit.com/r/Costco/comments/1yoeild/i_have_50_to_spend_on_myself_for_christmas_and/"
+     "label": "App Store",
+     "url": "https://apps.apple.com/us/app/muse-from-meta/id6760173601"
     }
    ]
   }
