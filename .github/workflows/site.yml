@@ -11,6 +11,7 @@ on:
       - "static/**"
       - "trendbot/build_site.py"
       - "trendbot/trend_map.py"
+      - ".github/workflows/site.yml"
   workflow_dispatch:
 
 permissions:
