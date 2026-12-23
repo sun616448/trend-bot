@@ -224,7 +224,8 @@ code { background: var(--bg-muted); padding: 2px 6px; border-radius: 6px; font-s
   .map-layout { flex-direction: column; }
   .map-detail { position: static; flex: none; width: 100%; max-height: none; }
 }
-.map-list { border-left: 3px solid var(--c); padding-left: 12px; margin-bottom: 16px; }
+.map-list { margin-bottom: 16px; }
+.map-list-head::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--c); margin: 6px -4px 0 0; order: -1; }
 .map-list-head, .map-list-item { display: flex; justify-content: space-between; gap: 12px; width: 100%; font: inherit; text-align: left; background: none; border: 0; color: var(--text-primary); cursor: pointer; padding: 10px 0; }
 .map-list-head { font-weight: 600; }
 .map-list-item { border-top: 1px solid var(--border); }
