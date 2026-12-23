@@ -1,0 +1,48 @@
+name: Rebuild site
+
+# Redeploys GitHub Pages when the map or the site code changes, without
+# collecting or calling Claude. The weekly digest run deploys on its own.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/map.json"
+      - "templates/**"
+      - "static/**"
+      - "trendbot/build_site.py"
+      - "trendbot/trend_map.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: weekly-digest
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --frozen
+      - run: uv run trendbot build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
