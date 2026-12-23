@@ -232,3 +232,4 @@ code { background: var(--bg-muted); padding: 2px 6px; border-radius: 6px; font-s
 .map-list-item.is-selected { color: var(--c); }
 .map-list-item.is-done { color: var(--text-tertiary); text-decoration: line-through; }
 .map-list .muted { flex: none; font-size: 12px; font-weight: 400; }
+.map-list-head { justify-content: flex-start; align-items: flex-start; } .map-list-head .muted { margin-left: auto; }
