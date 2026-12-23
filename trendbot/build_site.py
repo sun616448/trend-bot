@@ -91,6 +91,11 @@ def build(data: Path, out: Path) -> None:
             (out / "index.html").write_text(week_tpl.render(root="./", **ctx))
     if not weeks:
         (out / "index.html").write_text(env.get_template("empty.html").render(root="./"))
+    from trendbot.trend_map import build_items
+
+    map_items = build_items(data)
+    (out / "map.html").write_text(env.get_template("map.html").render(
+        root="./", weeks=weeks, page_title="Trend map", items_json=json.dumps(map_items, ensure_ascii=False).replace("</", "<\\/")))
     legal = env.get_template("legal.html")
     for name, title in (("terms", "Terms of use"), ("privacy", "Privacy policy")):
         body = markdown.markdown((ROOT / "templates" / f"_{name}.md").read_text())

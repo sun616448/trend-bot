@@ -1,0 +1,155 @@
+{
+ "_about": "Hand-added items for the trend map (map.html). Behaviors and headlines come from data/digests and data/threadcount on their own. Each item: key, branch (design, interest, reflect, headline, behavior), title, detail, weeks (ISO weeks), links [{label, url}]. Reusing a key merges weeks and links.",
+ "items": [
+  {
+   "key": "d:vintage-archive",
+   "branch": "design",
+   "title": "Vintage archive revival",
+   "detail": "70s and 80s Japanese graphic design, 1980s annual reports and travel posters keep showing up in your feed as reference.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": [
+    {
+     "label": "Annual report gallery",
+     "url": "https://annualreport.gallery/"
+    }
+   ]
+  },
+  {
+   "key": "d:y2k-palette",
+   "branch": "design",
+   "title": "Y2K blue and green palette",
+   "detail": "The late-90s aqua and lime palette coming back in posters and sites.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "d:winamp-skins",
+   "branch": "design",
+   "title": "Winamp-era skins, playful UI",
+   "detail": "Custom, toy-like interfaces over flat SaaS: skins, odd controls, personality.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "d:heraldry",
+   "branch": "design",
+   "title": "Modern heraldry crests",
+   "detail": "Illustrated crests and emblems used as brand marks.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "d:glass-blocks",
+   "branch": "design",
+   "title": "Glass blocks",
+   "detail": "Glass block textures in interiors and as a visual motif.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "i:taste",
+   "branch": "interest",
+   "title": "Taste is a muscle",
+   "detail": "Training your eye on purpose: old magazines, museums, weird movies.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": [
+    {
+     "label": "Chief Taste Officer",
+     "url": "https://chieftasteofficer.substack.com/"
+    }
+   ]
+  },
+  {
+   "key": "i:tools",
+   "branch": "interest",
+   "title": "Playful internet tools",
+   "detail": "Small odd tools like a reverse eyedropper or a hidden recommendation network.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "i:agency",
+   "branch": "interest",
+   "title": "Agency: just do things",
+   "detail": "Surface area for luck, building something, committing.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "i:writing",
+   "branch": "interest",
+   "title": "Writing practice",
+   "detail": "An essay a week; a poem, story and essay a day.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "i:networking",
+   "branch": "interest",
+   "title": "Networking and cold email",
+   "detail": "Cold emails that get answered, conversation starters.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "i:ai",
+   "branch": "interest",
+   "title": "AI and AI safety",
+   "detail": "Frontier labs, evals, alignment, how people react to AI.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "r:screenshot",
+   "branch": "reflect",
+   "title": "Which interface did I screenshot this week, and why?",
+   "detail": "Name the exact thing that made you keep it.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "r:post-headline",
+   "branch": "reflect",
+   "title": "Post one headline on Substack Notes",
+   "detail": "Pick one from Headlines to make.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  },
+  {
+   "key": "r:taste-note",
+   "branch": "reflect",
+   "title": "Write one taste note this week",
+   "detail": "Surface, context, predictive.",
+   "weeks": [
+    "2026-W52"
+   ],
+   "links": []
+  }
+ ]
+}

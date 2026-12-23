@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Trend map · Trend Pulse{% endblock %}
+{% block content %}
+<section class="hero">
+  <h1>Trend map</h1>
+  <p class="lede">Every behavior, design trend, interest, headline and reflection so far. Click a branch to fold it, click an item for its links. Stars and done marks stay in this browser.</p>
+</section>
+<div class="map-tools">
+  <input id="map-search" type="search" placeholder="Search the map" aria-label="Search the map">
+  <select id="map-week" aria-label="Week"></select>
+  <select id="map-show" aria-label="Show">
+    <option value="all">Everything</option>
+    <option value="recurring">Came back</option>
+    <option value="starred">Starred</option>
+    <option value="open">Not done</option>
+  </select>
+</div>
+<div class="map-layout">
+  <div class="map-canvas" id="map-canvas"></div>
+  <aside class="map-detail" id="map-detail" hidden></aside>
+</div>
+<script id="map-data" type="application/json">{{ items_json | safe }}</script>
+<script src="{{ root }}static/map.js"></script>
+{% endblock %}
