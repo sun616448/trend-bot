@@ -70,5 +70,77 @@
   "horizon": "3 months",
   "check_by": "2027-03-22",
   "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Chipless On Purpose",
+  "prediction": "Appliance and electronics listings start advertising the absence of apps and accounts as a feature, and disc-drive and non-smart model searches stay strong through the new year refresh cycle. Confirmed if a mainstream appliance brand markets a 'no app needed' line; killed if the only cheap options left ship connected by default and people shrug.",
+  "horizon": "6 months",
+  "check_by": "2027-06-28",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Emoji Over Faces",
+  "prediction": "Emoji and sticker face-covering becomes default etiquette for group photos among students and spreads to work and party posts, with phone photo apps surfacing one-tap face covering. Confirmed if a mainstream photo or social app ships an automatic face-cover option people actually use; killed if the habit stays a novelty tied to one viral graduation picture.",
+  "horizon": "6 months",
+  "check_by": "2027-06-28",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Handing Over The Laptop",
+  "prediction": "Within three months the 'I let the agent touch my machine' post becomes a standing genre on r/ChatGPT, and people will start sharing rules of engagement, restore points, a throwaway account, read-only access, before granting it. Confirmed if those precaution threads outnumber the pure horror stories; killed if agent modes ship sandboxed by default so there is nothing left to wreck.",
+  "horizon": "3 months",
+  "check_by": "2027-03-29",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Loud AI Abstinence",
+  "prediction": "Expect 'no AI used' lines to show up in creator bios, Etsy-style product listings and small-brand packaging, and expect how-to guides for hiding or disabling assistant buttons to keep circulating. It is confirmed if sellers start labelling human-made work as a selling point; it dies if assistant buttons become unremovable and people stop bothering to announce abstinence.",
+  "horizon": "3 months",
+  "check_by": "2027-03-29",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Offer-Button Grail Hunting",
+  "prediction": "January coat and boot shopping shifts further to resale apps and the offer button, with repair questions, elbow patches, zipper replacement, reproofing, becoming the top posts in fashion subs instead of buying advice. Confirmed if resale apps hold their App Store positions through the new-year reset; killed if post-holiday clearance prices undercut secondhand on the same pieces.",
+  "horizon": "3 months",
+  "check_by": "2027-03-29",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Screenshotting The Sale Price",
+  "prediction": "Price-screenshot threads spread from beauty subs into grocery and salon bookings, and people start demanding written quotes before service appointments as standard. Confirmed if a major beauty retailer publicly addresses pre-sale price changes or adds price history; killed if retailers lock prices during promos and the receipts stop appearing.",
+  "horizon": "3 months",
+  "check_by": "2027-03-29",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Small Creator Trust",
+  "prediction": "Brands shift gifting toward smaller accounts and 'don't buy this' reviews become a format creators lean on to prove independence, while audiences keep screenshotting creators' likes as receipts. Confirmed if beauty brands publicly run campaigns built on small accounts rather than headline names; killed if the same handful of big creators keep converting and the small-account preference stays talk.",
+  "horizon": "6 months",
+  "check_by": "2027-06-28",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Wrapping With Trash",
+  "prediction": "The habit carries past the holidays into birthdays and Valentine's, with grocery and bookshop tote bags treated as the wrap and retailers leaning into printed bags people are meant to keep. Confirmed if a grocery or coffee chain markets a bag explicitly as reusable gift wrap; killed if novelty wrap discounts pull people back to the roll.",
+  "horizon": "6 months",
+  "check_by": "2027-06-28",
+  "status": "open"
+ },
+ {
+  "week": "2026-W53",
+  "behavior": "Zipper-Check Shopping",
+  "prediction": "Expect component callouts, YKK stamps, full-grain versus bonded leather, cotton percentage, to move from BuyItForLife threads into product listings and TikTok unboxings as a standard check, with smaller brands naming their hardware suppliers in the copy. Confirmed if mainstream heritage brands start putting zipper and fabric sourcing on the product page; killed if the January return wave quiets the complaints.",
+  "horizon": "3 months",
+  "check_by": "2027-03-29",
+  "status": "open"
  }
 ]

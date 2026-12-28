@@ -1,8 +1,661 @@
 {
  "week": "2026-W53",
- "generated_at": "2026-12-28T21:49:21.641712Z",
- "model": null,
- "digest": null,
+ "generated_at": "2026-12-28T21:53:13.403671Z",
+ "model": "claude-opus-5",
+ "digest": {
+  "headline": "Refusing to use AI out loud became as much of a flex as finding a hundred-dollar coat for forty",
+  "tldr": [
+   "People are announcing what they did not ask ChatGPT to do, and stripping AI buttons out of their apps.",
+   "Others are going the other way and handing chatbots direct access to their computers, then posting the wreckage.",
+   "Shoppers are checking zippers, leather grain and labels before trusting any brand claim.",
+   "Gifts are getting wrapped in maps, grocery bags and old book pages instead of bought paper.",
+   "Discs, dumb appliances and secondhand parkas are being bought on purpose over anything that can be updated or revoked."
+  ],
+  "behaviors": [
+   {
+    "name": "Loud AI Abstinence",
+    "what_people_do": "People publicly announce that they did not use ChatGPT for anything, mock friends who ask a chatbot for cookie recipes, and remove AI buttons from their apps.",
+    "category": "say",
+    "area": "ai and tech",
+    "signals": "Saying you did it without AI is a cheap way to prove you still have your own skills and taste, and it sorts your feed into people who agree. Refusal has become an identity badge now that use is assumed by default.",
+    "themes": [
+     "ai behavior"
+    ],
+    "who_wins": "",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "likes on the 'did not ask chatGPT to do anything for me' post",
+      "value": "13015",
+      "source_url": "https://bsky.app/profile/byelacey.bsky.social/post/3n5l4k4lfxs2h"
+     },
+     {
+      "metric": "likes on the 'WEVE HAD RECIPES FOR THOUSANDS OF YEARS' post",
+      "value": "812",
+      "source_url": "https://bsky.app/profile/ziibiing.com/post/3n5mqwatgi226"
+     },
+     {
+      "metric": "likes on the post about X users removing the Grok button",
+      "value": "688",
+      "source_url": "https://bsky.app/profile/culturecrave.co/post/3n5ok5owbakr5"
+     },
+     {
+      "metric": "likes on the 'disappointing to read that you are using generative AI' reply",
+      "value": "550",
+      "source_url": "https://bsky.app/profile/bakedtoast.bsky.social/post/3n5p5joucvk2f"
+     }
+    ],
+    "example_accounts": [
+     "@byelacey.bsky.social",
+     "@ziibiing.com",
+     "@culturecrave.co",
+     "@bakedtoast.bsky.social"
+    ],
+    "outlook": "Expect 'no AI used' lines to show up in creator bios, Etsy-style product listings and small-brand packaging, and expect how-to guides for hiding or disabling assistant buttons to keep circulating. It is confirmed if sellers start labelling human-made work as a selling point; it dies if assistant buttons become unremovable and people stop bothering to announce abstinence.",
+    "horizon": "3 months",
+    "hero_url": "https://bsky.app/profile/byelacey.bsky.social/post/3n5l4k4lfxs2h",
+    "sources": [
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/byelacey.bsky.social/post/3n5l4k4lfxs2h"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/ziibiing.com/post/3n5mqwatgi226"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/culturecrave.co/post/3n5ok5owbakr5"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/bakedtoast.bsky.social/post/3n5p5joucvk2f"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": false,
+     "personal": true,
+     "photo_idea": "Phone screenshot of a short post reading 'i did not ask chatgpt to do anything for me'",
+     "format": "texts",
+     "hook": "saying you didn't ask chatgpt is the flex now"
+    },
+    "fit": 3,
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Handing Over The Laptop",
+    "what_people_do": "People give a chatbot access to their actual computer to fix a problem, then post what it did and how it talked to them afterwards.",
+    "category": "use",
+    "area": "ai and tech",
+    "signals": "Trust has moved from looking it up yourself to letting the thing drive, and posting the aftermath is how people work out how much control they are willing to give. The horror stories are a way of staying the smart one while still using it.",
+    "themes": [
+     "ai behavior"
+    ],
+    "who_wins": "OpenAI, whose ChatGPT is the tool people are handing control to.",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on 'ChatGPT absolutely dismantled my PC in 12 minutes'",
+      "value": "2166",
+      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/"
+     },
+     {
+      "metric": "comments on the same post",
+      "value": "1412",
+      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/"
+     },
+     {
+      "metric": "upvotes on the 'ChatGPT gave a very frustrated sigh' post",
+      "value": "1967",
+      "source_url": "https://www.reddit.com/r/ChatGPT/comments/1yuj85y/chatgpt_gave_a_very_frustrated_sigh_after_we_said/"
+     },
+     {
+      "metric": "likes on the post about a boss shipping a ChatGPT-built app",
+      "value": "329",
+      "source_url": "https://bsky.app/profile/soozuk.bsky.social/post/3n5ggfrswu22a"
+     }
+    ],
+    "example_accounts": [
+     "u/Regular-Engineer4386",
+     "u/shaneacton1",
+     "@soozuk.bsky.social"
+    ],
+    "outlook": "Within three months the 'I let the agent touch my machine' post becomes a standing genre on r/ChatGPT, and people will start sharing rules of engagement, restore points, a throwaway account, read-only access, before granting it. Confirmed if those precaution threads outnumber the pure horror stories; killed if agent modes ship sandboxed by default so there is nothing left to wreck.",
+    "horizon": "3 months",
+    "hero_url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/",
+    "sources": [
+     {
+      "label": "r/ChatGPT",
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1yuqpb1/chatgpt_absolutely_dismantled_my_pc_in_12_minutes/"
+     },
+     {
+      "label": "r/ChatGPT",
+      "url": "https://www.reddit.com/r/ChatGPT/comments/1yuj85y/chatgpt_gave_a_very_frustrated_sigh_after_we_said/"
+     },
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/soozuk.bsky.social/post/3n5ggfrswu22a"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Laptop screen mid-install with a chat window open beside a system settings panel",
+     "format": "desktop",
+     "hook": "gave the chatbot my laptop and it staged a military operation"
+    },
+    "fit": 4,
+    "people": 3,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Zipper-Check Shopping",
+    "what_people_do": "People open up gifts and new buys to inspect the zipper stamp, leather grain and stitching, then post proof when the brand's description does not match.",
+    "category": "buy",
+    "area": "shopping",
+    "signals": "With money tight, trust has shifted from brand name to details you can verify with your own hands, and knowing what to look for is a literacy flex. Posting the mismatch turns a bad buy into social credit.",
+    "themes": [
+     "squeezed middle"
+    ],
+    "who_wins": "YKK, whose stamped zippers people now treat as a pass-fail quality test.",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on the 'genuine leather' Carhartt wallet post",
+      "value": "5210",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1yu878d/dissapointed_at_christmas_not_for_what_i_got/"
+     },
+     {
+      "metric": "upvotes on the Buffalo Jackson zipper callout",
+      "value": "1227",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1yue9vz/buffalo_jackson_false_advertising/"
+     },
+     {
+      "metric": "upvotes on 'Exhausted by everything declining in quality'",
+      "value": "1571",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1yvbq7v/exhausted_by_everything_declining_in_quality/"
+     },
+     {
+      "metric": "upvotes on the PS2 reliability thread",
+      "value": "3182",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1yuoji9/what_specifically_happened_to_tech_that_has_made/"
+     }
+    ],
+    "example_accounts": [
+     "u/Oak_and_EmberDSM",
+     "u/LowOnPaint",
+     "u/brieasaurusrex",
+     "u/userrnam"
+    ],
+    "outlook": "Expect component callouts, YKK stamps, full-grain versus bonded leather, cotton percentage, to move from BuyItForLife threads into product listings and TikTok unboxings as a standard check, with smaller brands naming their hardware suppliers in the copy. Confirmed if mainstream heritage brands start putting zipper and fabric sourcing on the product page; killed if the January return wave quiets the complaints.",
+    "horizon": "3 months",
+    "hero_url": "https://www.reddit.com/r/BuyItForLife/comments/1yue9vz/buffalo_jackson_false_advertising/",
+    "sources": [
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1yu878d/dissapointed_at_christmas_not_for_what_i_got/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1yue9vz/buffalo_jackson_false_advertising/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1yvbq7v/exhausted_by_everything_declining_in_quality/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1yuoji9/what_specifically_happened_to_tech_that_has_made/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Close-up of a hand holding a bag zipper pull, checking for a stamped logo on the slider",
+     "format": "collage",
+     "hook": "everyone's checking the zipper before they trust the brand"
+    },
+    "fit": 4,
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Wrapping With Trash",
+    "what_people_do": "People wrap gifts in free travel maps, grocery tote bags, old book pages and saved scraps instead of buying wrapping paper.",
+    "category": "do",
+    "area": "home",
+    "signals": "Spending nothing on wrap reads as taste and a story rather than as being broke, and it lets you show effort when you cannot show price. Passing the habit down makes it a family trait instead of a cutback.",
+    "themes": [
+     "squeezed middle"
+    ],
+    "who_wins": "Trader Joe's, whose seasonal paper bags are being reused as the wrapping itself.",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on the free-maps wrapping post",
+      "value": "7162",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yqc95f/free_maps_used_for_wrapping_christmas_gifts/"
+     },
+     {
+      "metric": "upvotes on the Trader Joe's bags as wrapping paper tip",
+      "value": "4353",
+      "source_url": "https://www.reddit.com/r/traderjoes/comments/1yqk6dh/pro_tip_use_tjs_bags_as_wrapping_paper/"
+     },
+     {
+      "metric": "upvotes on the 'spent $0 on wrapping paper, used ephemera' post",
+      "value": "823",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1ytqu9t/spent_0_on_wrapping_paper_this_year_used_ephemera/"
+     },
+     {
+      "metric": "upvotes on the inherited-frugal-wrapping post",
+      "value": "1463",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yucwni/my_son_has_inherited_my_frugal_gene_and_i_am_so/"
+     }
+    ],
+    "example_accounts": [
+     "u/school-sp",
+     "u/Grouchy_Audience_684",
+     "u/angriepenguin",
+     "u/brithus"
+    ],
+    "outlook": "The habit carries past the holidays into birthdays and Valentine's, with grocery and bookshop tote bags treated as the wrap and retailers leaning into printed bags people are meant to keep. Confirmed if a grocery or coffee chain markets a bag explicitly as reusable gift wrap; killed if novelty wrap discounts pull people back to the roll.",
+    "horizon": "6 months",
+    "hero_url": "https://www.reddit.com/r/Frugal/comments/1yqc95f/free_maps_used_for_wrapping_christmas_gifts/",
+    "sources": [
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yqc95f/free_maps_used_for_wrapping_christmas_gifts/"
+     },
+     {
+      "label": "r/traderjoes",
+      "url": "https://www.reddit.com/r/traderjoes/comments/1yqk6dh/pro_tip_use_tjs_bags_as_wrapping_paper/"
+     },
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1ytqu9t/spent_0_on_wrapping_paper_this_year_used_ephemera/"
+     },
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yucwni/my_son_has_inherited_my_frugal_gene_and_i_am_so/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Presents wrapped in folded road maps and brown grocery bags tied with string under a tree",
+     "format": "collage",
+     "hook": "nobody i know bought wrapping paper this year"
+    },
+    "fit": 4,
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Chipless On Purpose",
+    "what_people_do": "People are buying discs, dumb appliances and old consoles on purpose, choosing things that cannot be updated, revoked or bricked.",
+    "category": "buy",
+    "area": "new products",
+    "signals": "Owning something you can hold beats renting a licence that can disappear, and picking the model without a screen is a quiet statement that you do not trust software to last. It is a hedge dressed as a taste choice.",
+    "themes": [
+     "squeezed middle",
+     "other"
+    ],
+    "who_wins": "Secondhand shops like Oxfam and disc sellers picking up buyers leaving streaming.",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on the 'CD and DVD sales soar' thread",
+      "value": "28193",
+      "source_url": "https://www.reddit.com/r/technology/comments/1ysmssl/cd_and_dvd_sales_soar_as_buyers_get_fed_up_with/"
+     },
+     {
+      "metric": "upvotes on the PlayStation disc-cutoff backlash thread",
+      "value": "32748",
+      "source_url": "https://www.reddit.com/r/technology/comments/1yq7mhn/playstation_deletes_nostalgic_christmas_post/"
+     },
+     {
+      "metric": "upvotes on 'I love my new, dumb washing machine'",
+      "value": "5060",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1ysqavx/i_love_my_new_dumb_washing_machine/"
+     }
+    ],
+    "example_accounts": [
+     "u/MarvelsGrantMan136",
+     "u/yourfavchoom",
+     "u/just_other_human"
+    ],
+    "outlook": "Appliance and electronics listings start advertising the absence of apps and accounts as a feature, and disc-drive and non-smart model searches stay strong through the new year refresh cycle. Confirmed if a mainstream appliance brand markets a 'no app needed' line; killed if the only cheap options left ship connected by default and people shrug.",
+    "horizon": "6 months",
+    "hero_url": "https://www.reddit.com/r/BuyItForLife/comments/1ysqavx/i_love_my_new_dumb_washing_machine/",
+    "sources": [
+     {
+      "label": "r/technology",
+      "url": "https://www.reddit.com/r/technology/comments/1ysmssl/cd_and_dvd_sales_soar_as_buyers_get_fed_up_with/"
+     },
+     {
+      "label": "r/technology",
+      "url": "https://www.reddit.com/r/technology/comments/1yq7mhn/playstation_deletes_nostalgic_christmas_post/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1ysqavx/i_love_my_new_dumb_washing_machine/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "A stack of DVDs next to a washing machine with a mechanical dial instead of a screen",
+     "format": "collage",
+     "hook": "buying things on purpose that can't get an update"
+    },
+    "fit": 4,
+    "people": 3,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Offer-Button Grail Hunting",
+    "what_people_do": "People are buying their winter coats and bags secondhand, lowballing with the offer button, and repairing inherited pieces instead of buying new.",
+    "category": "buy",
+    "area": "shopping",
+    "signals": "The flex is the find: paying little for something well made proves patience and eye rather than budget, and a repaired hand-me-down carries a story a new coat cannot. It reframes thrift as sport.",
+    "themes": [
+     "squeezed middle"
+    ],
+    "who_wins": "eBay and Vinted, where the hunting and the offers happen.",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on the $40 eBay parka post",
+      "value": "1976",
+      "source_url": "https://www.reddit.com/r/Frugal/comments/1yukbts/i_bought_a_1200_dollar_woolworth_parka_on_ebay/"
+     },
+     {
+      "metric": "upvotes on the inherited sheepskin coat repair post",
+      "value": "565",
+      "source_url": "https://www.reddit.com/r/malefashionadvice/comments/1yu3chk/considering_inheriting_and_repairing_this/"
+     },
+     {
+      "metric": "upvotes on the inherited Japanese clay pot post",
+      "value": "1123",
+      "source_url": "https://www.reddit.com/r/BuyItForLife/comments/1ysiprj/my_wifes_aunt_gave_us_this_old_japanese_potanyone/"
+     },
+     {
+      "metric": "Vinted's position on the US App Store top free chart",
+      "value": "#6",
+      "source_url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380"
+     }
+    ],
+    "example_accounts": [
+     "u/FauxPositif9390",
+     "u/MaterialFun5941",
+     "u/justwatchthefire"
+    ],
+    "outlook": "January coat and boot shopping shifts further to resale apps and the offer button, with repair questions, elbow patches, zipper replacement, reproofing, becoming the top posts in fashion subs instead of buying advice. Confirmed if resale apps hold their App Store positions through the new-year reset; killed if post-holiday clearance prices undercut secondhand on the same pieces.",
+    "horizon": "3 months",
+    "hero_url": "https://www.reddit.com/r/Frugal/comments/1yukbts/i_bought_a_1200_dollar_woolworth_parka_on_ebay/",
+    "sources": [
+     {
+      "label": "r/Frugal",
+      "url": "https://www.reddit.com/r/Frugal/comments/1yukbts/i_bought_a_1200_dollar_woolworth_parka_on_ebay/"
+     },
+     {
+      "label": "r/malefashionadvice",
+      "url": "https://www.reddit.com/r/malefashionadvice/comments/1yu3chk/considering_inheriting_and_repairing_this/"
+     },
+     {
+      "label": "r/BuyItForLife",
+      "url": "https://www.reddit.com/r/BuyItForLife/comments/1ysiprj/my_wifes_aunt_gave_us_this_old_japanese_potanyone/"
+     },
+     {
+      "label": "App Store top free (US)",
+      "url": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": false,
+     "personal": true,
+     "photo_idea": "A heavy vintage parka laid on a bed next to a phone showing the resale listing",
+     "format": "postcard",
+     "hook": "the flex is the find, not the price tag"
+    },
+    "fit": 3,
+    "people": 3,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Screenshotting The Sale Price",
+    "what_people_do": "Shoppers screenshot prices before a sale starts, compare them after, and post receipts when a retailer quietly marks an item up or an estimate balloons.",
+    "category": "do",
+    "area": "shopping",
+    "signals": "People assume prices are being set against them personally, so they build their own evidence file instead of trusting the sticker. Walking away from a loyalty tier is a way of saying you will not be farmed for status points.",
+    "themes": [
+     "squeezed middle"
+    ],
+    "who_wins": "",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "upvotes on the 'Sephora raised the price for the sale' post",
+      "value": "257",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yu5jks/sephora_raised_the_price_for_the_sale/"
+     },
+     {
+      "metric": "upvotes on the Ulta salon upcharge post",
+      "value": "1189",
+      "source_url": "https://www.reddit.com/r/Ulta/comments/1yrlfq3/is_it_normal_to_be_upcharged_from_220_to_620_at/"
+     },
+     {
+      "metric": "upvotes on the post about dropping Rouge status",
+      "value": "235",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yuqtnp/wtf_sephora/"
+     },
+     {
+      "metric": "upvotes on the yearly purchase review post",
+      "value": "232",
+      "source_url": "https://www.reddit.com/r/Sephora/comments/1yrc6tx/my_yearly_review_of_all_the_purchases_i_have_made/"
+     }
+    ],
+    "example_accounts": [
+     "u/Silveerrrrrr",
+     "u/Candid_Corgi_7401",
+     "u/M-Sear",
+     "u/scarletofmagic"
+    ],
+    "outlook": "Price-screenshot threads spread from beauty subs into grocery and salon bookings, and people start demanding written quotes before service appointments as standard. Confirmed if a major beauty retailer publicly addresses pre-sale price changes or adds price history; killed if retailers lock prices during promos and the receipts stop appearing.",
+    "horizon": "3 months",
+    "hero_url": "https://www.reddit.com/r/Ulta/comments/1yrlfq3/is_it_normal_to_be_upcharged_from_220_to_620_at/",
+    "sources": [
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yu5jks/sephora_raised_the_price_for_the_sale/"
+     },
+     {
+      "label": "r/Ulta",
+      "url": "https://www.reddit.com/r/Ulta/comments/1yrlfq3/is_it_normal_to_be_upcharged_from_220_to_620_at/"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yuqtnp/wtf_sephora/"
+     },
+     {
+      "label": "r/Sephora",
+      "url": "https://www.reddit.com/r/Sephora/comments/1yrc6tx/my_yearly_review_of_all_the_purchases_i_have_made/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Two phone screenshots side by side of the same product page showing different prices",
+     "format": "texts",
+     "hook": "screenshot the price before the sale, seriously"
+    },
+    "fit": 4,
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Small Creator Trust",
+    "what_people_do": "People say they believe tiny accounts over huge ones, and check a creator's comment likes, unfulfilled preorders and basic skills before buying anything they recommend.",
+    "category": "use",
+    "area": "media and culture",
+    "signals": "A paid endorsement is now the default assumption, so proof of use and a visible track record become the trust currency. Vetting who you follow is also a values check, not just a shopping one.",
+    "themes": [
+     "creator-led"
+    ],
+    "who_wins": "",
+    "stage": "building",
+    "evidence": [
+     {
+      "metric": "comments on the 'do you trust a creator with 5K followers more' thread",
+      "value": "24",
+      "source_url": "https://www.reddit.com/r/socialmedia/comments/1yu26b3/do_you_trust_a_creator_with_5k_followers_more/"
+     },
+     {
+      "metric": "upvotes on the 'influencers that can't do makeup' thread",
+      "value": "636",
+      "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1ysuu30/influencers_that_cant_do_makeup/"
+     },
+     {
+      "metric": "upvotes on the thread tracking a creator's likes on political comments",
+      "value": "607",
+      "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yuc05g/chloe_morello_publicly_showing_her_support_for_jk/"
+     },
+     {
+      "metric": "upvotes on the unfulfilled palette preorder thread",
+      "value": "192",
+      "source_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yqh91o/marsté_and_their_debacle_is_being_discussed_or/"
+     }
+    ],
+    "example_accounts": [
+     "u/PriorityAny7711",
+     "u/Dense-Reason-8174",
+     "u/Hello_ImAnxiety",
+     "u/WidgetMakerToday"
+    ],
+    "outlook": "Brands shift gifting toward smaller accounts and 'don't buy this' reviews become a format creators lean on to prove independence, while audiences keep screenshotting creators' likes as receipts. Confirmed if beauty brands publicly run campaigns built on small accounts rather than headline names; killed if the same handful of big creators keep converting and the small-account preference stays talk.",
+    "horizon": "6 months",
+    "hero_url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1ysuu30/influencers_that_cant_do_makeup/",
+    "sources": [
+     {
+      "label": "r/socialmedia",
+      "url": "https://www.reddit.com/r/socialmedia/comments/1yu26b3/do_you_trust_a_creator_with_5k_followers_more/"
+     },
+     {
+      "label": "r/BeautyGuruChatter",
+      "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1ysuu30/influencers_that_cant_do_makeup/"
+     },
+     {
+      "label": "r/BeautyGuruChatter",
+      "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yuc05g/chloe_morello_publicly_showing_her_support_for_jk/"
+     },
+     {
+      "label": "r/BeautyGuruChatter",
+      "url": "https://www.reddit.com/r/BeautyGuruChatter/comments/1yqh91o/marsté_and_their_debacle_is_being_discussed_or/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Phone showing a creator profile with a small follower count next to a half-used product",
+     "format": "quiz",
+     "hook": "you trust the girl with five thousand followers more and you're right"
+    },
+    "fit": 4,
+    "people": 4,
+    "growth": null,
+    "status": null
+   },
+   {
+    "name": "Emoji Over Faces",
+    "what_people_do": "People cover friends' faces with emojis before posting group photos and push back on being filmed by livestreams and camera glasses in public.",
+    "category": "do",
+    "area": "ai and tech",
+    "signals": "Being identifiable in someone else's post is now treated as a real risk, so blurring faces is a courtesy that marks you as safe to be around. It is privacy as manners rather than as paranoia.",
+    "themes": [
+     "ai behavior",
+     "irl and community"
+    ],
+    "who_wins": "",
+    "stage": "early",
+    "evidence": [
+     {
+      "metric": "likes on the post about a graduation photo with emoji-covered faces",
+      "value": "335",
+      "source_url": "https://bsky.app/profile/yourdigitalbrain.bsky.social/post/3n5o42tke4q2b"
+     },
+     {
+      "metric": "upvotes on the smart glasses backlash thread",
+      "value": "3476",
+      "source_url": "https://www.reddit.com/r/apple/comments/1ysrcpi/smart_glasses_backlash_continues_with_ban_ahead/"
+     },
+     {
+      "metric": "upvotes on the in-store livestream safety post",
+      "value": "497",
+      "source_url": "https://www.reddit.com/r/starbucks/comments/1ysx0j4/please_practice_internet_safety_at_all_time/"
+     }
+    ],
+    "example_accounts": [
+     "@yourdigitalbrain.bsky.social",
+     "u/FollowingFeisty5321",
+     "u/Imtiredofthisgrampaw"
+    ],
+    "outlook": "Emoji and sticker face-covering becomes default etiquette for group photos among students and spreads to work and party posts, with phone photo apps surfacing one-tap face covering. Confirmed if a mainstream photo or social app ships an automatic face-cover option people actually use; killed if the habit stays a novelty tied to one viral graduation picture.",
+    "horizon": "6 months",
+    "hero_url": "https://bsky.app/profile/yourdigitalbrain.bsky.social/post/3n5o42tke4q2b",
+    "sources": [
+     {
+      "label": "Bluesky",
+      "url": "https://bsky.app/profile/yourdigitalbrain.bsky.social/post/3n5o42tke4q2b"
+     },
+     {
+      "label": "r/apple",
+      "url": "https://www.reddit.com/r/apple/comments/1ysrcpi/smart_glasses_backlash_continues_with_ban_ahead/"
+     },
+     {
+      "label": "r/starbucks",
+      "url": "https://www.reddit.com/r/starbucks/comments/1ysx0j4/please_practice_internet_safety_at_all_time/"
+     }
+    ],
+    "threadcount": {
+     "photographable": true,
+     "has_why": true,
+     "early": true,
+     "personal": true,
+     "photo_idea": "Group photo on a phone screen with emoji stickers placed over everyone's faces",
+     "format": "collage",
+     "hook": "emojis over your friends' faces is the new photo etiquette"
+    },
+    "fit": 4,
+    "people": 3,
+    "growth": null,
+    "status": null
+   }
+  ]
+ },
  "signal_count": 1090,
  "source_counts": {
   "reddit": 415,
@@ -14,7 +667,17 @@
   "rss": 299,
   "tiktok": 3
  },
- "media": {},
+ "media": {
+  "b:0": "f253394710.webp",
+  "b:2": "f65e8e086c.jpg",
+  "b:3": "db61024f6b.jpg",
+  "b:4": "5537ce3166.jpg",
+  "b:5": "ad89c1029d.jpg",
+  "b:6": "7ed6c2dce7.png",
+  "b:7": "ae2726a32e.png",
+  "b:8": "94cf90a50d.webp",
+  "b:1": "9d32328369.jpg"
+ },
  "notes": [
   "youtube: returned no signals",
   "tiktok: saved session was rejected, fell back to the logged-out top few; run `uv run trendbot tiktok-login` and update the TIKTOK_STORAGE_STATE secret"
