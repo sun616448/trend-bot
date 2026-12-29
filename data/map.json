@@ -150,6 +150,71 @@
     "2026-W52"
    ],
    "links": []
+  },
+  {
+   "key": "d:walkable-3d-archives",
+   "branch": "design",
+   "title": "Walkable 3D archives",
+   "detail": "People rebuild real places from old sketches and photos, like the 1984 Berlin Wall with its graffiti or Apple's 1977 offices.",
+   "weeks": [
+    "2026-W53"
+   ],
+   "links": [
+    {
+     "label": "Berlin Wall 1984",
+     "url": "https://mackgrenfell.com/berlin-wall"
+    }
+   ]
+  },
+  {
+   "key": "d:fonts-that-carry-extra-info",
+   "branch": "design",
+   "title": "Fonts that carry extra info",
+   "detail": "Say Sans marks silent letters, sounds and stress inside the letters, so it teaches you how to say a word.",
+   "weeks": [
+    "2026-W53"
+   ],
+   "links": [
+    {
+     "label": "Say Sans",
+     "url": "https://adam.am/saysans/"
+    }
+   ]
+  },
+  {
+   "key": "d:everyone-is-building-no-one-is-using",
+   "branch": "design",
+   "title": "Everyone is building, no one is using",
+   "detail": "HN's top post of the week (1885 points). A check on \"just build something\".",
+   "weeks": [
+    "2026-W53"
+   ],
+   "links": [
+    {
+     "label": "Hacker News thread",
+     "url": "https://news.ycombinator.com/item?id=51061881"
+    }
+   ]
+  },
+  {
+   "key": "r:what-did-i-build-this-year-that-someone-else-actually-used",
+   "branch": "reflect",
+   "title": "What did I build this year that someone else actually used?",
+   "detail": "",
+   "weeks": [
+    "2026-W53"
+   ],
+   "links": []
+  },
+  {
+   "key": "r:rebuild-one-old-object-or-place-i-love-as-a-web-page",
+   "branch": "reflect",
+   "title": "Rebuild one old object or place I love as a web page",
+   "detail": "Even a rough one, this week.",
+   "weeks": [
+    "2026-W53"
+   ],
+   "links": []
   }
  ]
 }
