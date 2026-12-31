@@ -1,220 +1,265 @@
 {
- "_about": "Hand-added items for the trend map (map.html). Behaviors and headlines come from data/digests and data/threadcount on their own. Each item: key, branch (design, interest, reflect, headline, behavior), title, detail, weeks (ISO weeks), links [{label, url}]. Reusing a key merges weeks and links.",
- "items": [
-  {
-   "key": "d:vintage-archive",
-   "branch": "design",
-   "title": "Vintage archive revival",
-   "detail": "70s and 80s Japanese graphic design, 1980s annual reports and travel posters keep showing up in your feed as reference.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": [
+  "_about": "Hand-added items for the trend map (map.html). Behaviors and headlines come from data/digests and data/threadcount on their own. Each item: key, branch (design, interest, reflect, headline, behavior), title, detail, weeks (ISO weeks), links [{label, url}]. Reusing a key merges weeks and links.",
+  "items": [
     {
-     "label": "Annual report gallery",
-     "url": "https://annualreport.gallery/"
-    }
-   ]
-  },
-  {
-   "key": "d:y2k-palette",
-   "branch": "design",
-   "title": "Y2K blue and green palette",
-   "detail": "The late-90s aqua and lime palette coming back in posters and sites.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "d:winamp-skins",
-   "branch": "design",
-   "title": "Winamp-era skins, playful UI",
-   "detail": "Custom, toy-like interfaces over flat SaaS: skins, odd controls, personality.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "d:heraldry",
-   "branch": "design",
-   "title": "Modern heraldry crests",
-   "detail": "Illustrated crests and emblems used as brand marks.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "d:glass-blocks",
-   "branch": "design",
-   "title": "Glass blocks",
-   "detail": "Glass block textures in interiors and as a visual motif.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "i:taste",
-   "branch": "interest",
-   "title": "Taste is a muscle",
-   "detail": "Training your eye on purpose: old magazines, museums, weird movies.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": [
+      "key": "d:vintage-archive",
+      "branch": "design",
+      "title": "Vintage archive revival",
+      "detail": "70s and 80s Japanese graphic design, 1980s annual reports and travel posters keep showing up in your feed as reference.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": [
+        {
+          "label": "Annual report gallery",
+          "url": "https://annualreport.gallery/"
+        }
+      ]
+    },
     {
-     "label": "Chief Taste Officer",
-     "url": "https://chieftasteofficer.substack.com/"
-    }
-   ]
-  },
-  {
-   "key": "i:tools",
-   "branch": "interest",
-   "title": "Playful internet tools",
-   "detail": "Small odd tools like a reverse eyedropper or a hidden recommendation network.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "i:agency",
-   "branch": "interest",
-   "title": "Agency: just do things",
-   "detail": "Surface area for luck, building something, committing.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "i:writing",
-   "branch": "interest",
-   "title": "Writing practice",
-   "detail": "An essay a week; a poem, story and essay a day.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "i:networking",
-   "branch": "interest",
-   "title": "Networking and cold email",
-   "detail": "Cold emails that get answered, conversation starters.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "i:ai",
-   "branch": "interest",
-   "title": "AI and AI safety",
-   "detail": "Frontier labs, evals, alignment, how people react to AI.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "r:screenshot",
-   "branch": "reflect",
-   "title": "Which interface did I screenshot this week, and why?",
-   "detail": "Name the exact thing that made you keep it.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "r:post-headline",
-   "branch": "reflect",
-   "title": "Post one headline on Substack Notes",
-   "detail": "Pick one from Headlines to make.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "r:taste-note",
-   "branch": "reflect",
-   "title": "Write one taste note this week",
-   "detail": "Surface, context, predictive.",
-   "weeks": [
-    "2026-W52"
-   ],
-   "links": []
-  },
-  {
-   "key": "d:walkable-3d-archives",
-   "branch": "design",
-   "title": "Walkable 3D archives",
-   "detail": "People rebuild real places from old sketches and photos, like the 1984 Berlin Wall with its graffiti or Apple's 1977 offices.",
-   "weeks": [
-    "2026-W53"
-   ],
-   "links": [
+      "key": "d:y2k-palette",
+      "branch": "design",
+      "title": "Y2K blue and green palette",
+      "detail": "The late-90s aqua and lime palette coming back in posters and sites.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
     {
-     "label": "Berlin Wall 1984",
-     "url": "https://mackgrenfell.com/berlin-wall"
-    }
-   ]
-  },
-  {
-   "key": "d:fonts-that-carry-extra-info",
-   "branch": "design",
-   "title": "Fonts that carry extra info",
-   "detail": "Say Sans marks silent letters, sounds and stress inside the letters, so it teaches you how to say a word.",
-   "weeks": [
-    "2026-W53"
-   ],
-   "links": [
+      "key": "d:winamp-skins",
+      "branch": "design",
+      "title": "Winamp-era skins, playful UI",
+      "detail": "Custom, toy-like interfaces over flat SaaS: skins, odd controls, personality.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
     {
-     "label": "Say Sans",
-     "url": "https://adam.am/saysans/"
-    }
-   ]
-  },
-  {
-   "key": "d:everyone-is-building-no-one-is-using",
-   "branch": "design",
-   "title": "Everyone is building, no one is using",
-   "detail": "HN's top post of the week (1885 points). A check on \"just build something\".",
-   "weeks": [
-    "2026-W53"
-   ],
-   "links": [
+      "key": "d:heraldry",
+      "branch": "design",
+      "title": "Modern heraldry crests",
+      "detail": "Illustrated crests and emblems used as brand marks.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
     {
-     "label": "Hacker News thread",
-     "url": "https://news.ycombinator.com/item?id=51061881"
+      "key": "d:glass-blocks",
+      "branch": "design",
+      "title": "Glass blocks",
+      "detail": "Glass block textures in interiors and as a visual motif.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "i:taste",
+      "branch": "interest",
+      "title": "Taste is a muscle",
+      "detail": "Training your eye on purpose: old magazines, museums, weird movies.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": [
+        {
+          "label": "Chief Taste Officer",
+          "url": "https://chieftasteofficer.substack.com/"
+        }
+      ]
+    },
+    {
+      "key": "i:tools",
+      "branch": "interest",
+      "title": "Playful internet tools",
+      "detail": "Small odd tools like a reverse eyedropper or a hidden recommendation network.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "i:agency",
+      "branch": "interest",
+      "title": "Agency: just do things",
+      "detail": "Surface area for luck, building something, committing.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "i:writing",
+      "branch": "interest",
+      "title": "Writing practice",
+      "detail": "An essay a week; a poem, story and essay a day.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "i:networking",
+      "branch": "interest",
+      "title": "Networking and cold email",
+      "detail": "Cold emails that get answered, conversation starters.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "i:ai",
+      "branch": "interest",
+      "title": "AI and AI safety",
+      "detail": "Frontier labs, evals, alignment, how people react to AI.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "r:screenshot",
+      "branch": "reflect",
+      "title": "Which interface did I screenshot this week, and why?",
+      "detail": "Name the exact thing that made you keep it.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "r:post-headline",
+      "branch": "reflect",
+      "title": "Post one headline on Substack Notes",
+      "detail": "Pick one from Headlines to make.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "r:taste-note",
+      "branch": "reflect",
+      "title": "Write one taste note this week",
+      "detail": "Surface, context, predictive.",
+      "weeks": [
+        "2026-W52"
+      ],
+      "links": []
+    },
+    {
+      "key": "d:walkable-3d-archives",
+      "branch": "design",
+      "title": "Walkable 3D archives",
+      "detail": "People rebuild real places from old sketches and photos, like the 1984 Berlin Wall with its graffiti or Apple's 1977 offices.",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "Berlin Wall 1984",
+          "url": "https://mackgrenfell.com/berlin-wall"
+        }
+      ]
+    },
+    {
+      "key": "d:fonts-that-carry-extra-info",
+      "branch": "design",
+      "title": "Fonts that carry extra info",
+      "detail": "Say Sans marks silent letters, sounds and stress inside the letters, so it teaches you how to say a word.",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "Say Sans",
+          "url": "https://adam.am/saysans/"
+        }
+      ]
+    },
+    {
+      "key": "d:everyone-is-building-no-one-is-using",
+      "branch": "design",
+      "title": "Everyone is building, no one is using",
+      "detail": "HN's top post of the week (1885 points). A check on \"just build something\".",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "Hacker News thread",
+          "url": "https://news.ycombinator.com/item?id=51061881"
+        }
+      ]
+    },
+    {
+      "key": "r:what-did-i-build-this-year-that-someone-else-actually-used",
+      "branch": "reflect",
+      "title": "What did I build this year that someone else actually used?",
+      "detail": "",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": []
+    },
+    {
+      "key": "r:rebuild-one-old-object-or-place-i-love-as-a-web-page",
+      "branch": "reflect",
+      "title": "Rebuild one old object or place I love as a web page",
+      "detail": "Even a rough one, this week.",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": []
+    },
+    {
+      "key": "d:melbourne-now",
+      "branch": "design",
+      "title": "Melbourne Now",
+      "detail": "All of Melbourne rebuilt in 3D with the real trams, trains and buses moving live",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "melb.now",
+          "url": "https://melb.now/"
+        }
+      ]
+    },
+    {
+      "key": "d:chip-descent",
+      "branch": "design",
+      "title": "Chip Descent",
+      "detail": "1,850 chips from 1964 to now at true size, and you can zoom into any of them down to the atoms",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "Chip Descent",
+          "url": "https://chipsimulator.vercel.app/#/archive"
+        }
+      ]
+    },
+    {
+      "key": "d:noto-sans-markdown",
+      "branch": "design",
+      "title": "Noto Sans Markdown",
+      "detail": "A font that styles plain Markdown as you type using ligatures",
+      "weeks": [
+        "2026-W53"
+      ],
+      "links": [
+        {
+          "label": "Noto Sans Markdown",
+          "url": "https://krzyzanowskim.com/notosans-markdown/"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "key": "r:what-did-i-build-this-year-that-someone-else-actually-used",
-   "branch": "reflect",
-   "title": "What did I build this year that someone else actually used?",
-   "detail": "",
-   "weeks": [
-    "2026-W53"
-   ],
-   "links": []
-  },
-  {
-   "key": "r:rebuild-one-old-object-or-place-i-love-as-a-web-page",
-   "branch": "reflect",
-   "title": "Rebuild one old object or place I love as a web page",
-   "detail": "Even a rough one, this week.",
-   "weeks": [
-    "2026-W53"
-   ],
-   "links": []
-  }
- ]
+  ]
 }
